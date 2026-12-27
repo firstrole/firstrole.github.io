@@ -17,20 +17,17 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: python fetch_jobs.py
         env:
-          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
-          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
-          ALERT_EMAILS: ${{ secrets.ALERT_EMAILS }}
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          ALERT_SECRET: ${{ secrets.ALERT_SECRET }}
       - name: Save results
         id: save
         run: |
-          git add docs/jobs.json state.json
+          git add docs/jobs.json docs/companies.json state.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
