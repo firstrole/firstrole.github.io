@@ -5,63 +5,81 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>First Role: internships and fresher jobs in India</title>
 <meta name="description" content="Internships and fresher jobs in India, read directly from company career portals.">
-<meta name="theme-color" content="#1d3a9e">
+<meta name="theme-color" content="#0d3b33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d3b33'/%3E%3Cpath d='M9 23V9h14M9 16h10' stroke='%23c8f169' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;750&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#141d38;--muted:#56607a;--line:#dde2ef;--bg:#f3f5fb;--card:#fff;--blue:#1d3a9e;--link:#2447bd;--soft:#e8edfc;--sun:#ffc531;color-scheme:light}
-@media(prefers-color-scheme:dark){:root{--ink:#e8ecf8;--muted:#a2acc6;--line:#2b3655;--bg:#0e1528;--card:#161f38;--blue:#1b3180;--link:#a5b9ff;--soft:#223058;color-scheme:dark}}
+:root{--ink:#0c2621;--muted:#52665f;--line:#d9e2de;--bg:#f2f6f4;--card:#fff;--deep:#0d3b33;--blue:#0d3b33;--link:#0b6b58;--lime:#c8f169;--sun:#c8f169;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--ink:#e6f0ec;--muted:#9db3ab;--line:#28433c;--bg:#081a16;--card:#0f2721;--deep:#0d3b33;--blue:#17604f;--link:#7fdcc3;color-scheme:dark}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:1040px;margin:auto;padding:0 20px}
-button,input,select{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.band{background:var(--blue);color:#fff;padding:20px 0 76px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px}
-.brand{font-weight:750;font-size:1.15rem;letter-spacing:-.01em}
-#alerts{background:var(--sun);color:#141d38;font-weight:650;padding:10px 16px;border-radius:8px;border:0}
+h1,h2,h3,.brand{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 [hidden]{display:none!important}
-h1{font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.06;letter-spacing:-.035em;margin:36px 0 12px;max-width:17ch;text-wrap:balance}
-.band p{margin:0;max-width:52ch;color:#dbe3ff}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:-48px;display:grid;grid-template-columns:1fr 170px 150px;gap:10px;box-shadow:0 10px 30px -18px #0b1a4d80}
-input,select{width:100%;min-width:0;height:48px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:0 12px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 28px}
-.chip{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:.93rem}
-.chip span{color:var(--muted);margin-left:5px;font-variant-numeric:tabular-nums}
-.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.chip[aria-pressed=true] span{color:inherit}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;min-height:32px}
-#count{margin:0;font-weight:650}
-.text{background:none;border:0;color:var(--link);font-weight:600;padding:6px 0}
-ul{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
-li{display:grid;grid-template-columns:48px 1fr auto;gap:4px 16px;align-items:center;padding:16px 18px}
-li+li{border-top:1px solid var(--line)}
-.mono{width:48px;height:48px;border-radius:10px;background:var(--soft);color:var(--link);display:grid;place-items:center;font-weight:750;font-size:1.15rem}
-h2{font-size:1.06rem;line-height:1.35;margin:0;overflow-wrap:anywhere}
-.new{display:inline-block;background:var(--sun);color:#141d38;font-size:.74rem;font-weight:700;border-radius:4px;padding:1px 6px;margin-left:8px;vertical-align:2px}
-.meta{margin:2px 0 0;font-size:.92rem;color:var(--muted);overflow-wrap:anywhere}
-.meta b{color:var(--ink);font-weight:600}
-.act{display:flex;gap:8px;align-items:center}
-.save{width:44px;height:44px;border:1px solid var(--line);border-radius:8px;background:none;display:grid;place-items:center}
-.save svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
-.save[aria-pressed=true] svg{fill:var(--sun);stroke:#b57f00}
-.apply{background:var(--blue);color:#fff;font-weight:650;text-decoration:none;border-radius:8px;height:44px;padding:0 18px;display:grid;place-items:center}
-@media(hover:hover){.apply:hover{background:#142c7f}.chip:hover,.save:hover{border-color:var(--link)}}
-#more{display:block;margin:20px auto 0;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:11px 22px;font-weight:600}
-footer{color:var(--muted);font-size:.9rem;padding:36px 20px 48px!important}
+:focus-visible{outline:3px solid #3aa88e;outline-offset:2px}
 .sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-@media(max-width:680px){
-.band{padding-bottom:64px}h1{margin-top:24px}
-.panel{grid-template-columns:1fr 1fr}.panel label:first-child{grid-column:1/-1}
-.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:4px 20px;scrollbar-width:none}.chip{white-space:nowrap}
-li{grid-template-columns:40px 1fr;gap:10px 12px;padding:16px 14px;align-items:start}.mono{width:40px;height:40px;font-size:1rem}
-.act{grid-column:2}.apply{flex:1}
+.wrap{max-width:1180px;margin:auto;padding:0 24px}
+.hero{background:var(--deep);color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;height:76px}
+.brand{font-weight:750;font-size:1.3rem;letter-spacing:-.02em}
+.cta{background:var(--lime);color:#0c2621;border:0;border-radius:99px;font-weight:650;padding:11px 20px}
+.lead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr);gap:56px;align-items:end;padding:36px 0 48px}
+h1{font-size:clamp(2.3rem,5.4vw,4rem);line-height:1.02;letter-spacing:-.028em;font-weight:750;margin:0 0 16px;text-wrap:balance}
+.lead p{margin:0 0 26px;color:#c3dbd3;max-width:46ch;font-size:1.06rem}
+.search{display:flex;align-items:center;background:#fff;border-radius:14px;padding:0 18px;color:#0c2621;max-width:560px}
+.search:focus-within{outline:3px solid var(--lime)}
+.search svg{width:22px;flex:none;stroke:#52665f;fill:none;stroke-width:2}
+.search input{flex:1;min-width:0;border:0;background:none;height:58px;padding:0 12px;outline:0;color:#0c2621;font-size:1.05rem}
+.search input::placeholder{color:#5f726b}
+.hot h2{font-size:1.05rem;margin:0 0 6px;font-weight:600}
+.hot button{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-top:1px solid #ffffff2e;padding:11px 0;color:#fff;text-align:left;font-weight:600}
+.hot button span{color:var(--lime);font-weight:500;white-space:nowrap;padding-left:12px}
+.page{display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;padding-top:32px}
+.side{position:sticky;top:20px;align-self:start;display:grid;gap:22px}
+.side h2,.side label.f{font:600 .95rem system-ui,sans-serif;margin:0 0 6px}
+.side label.f{display:grid;gap:6px}
+.side select{height:44px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 10px;font-weight:400}
+#fields{display:grid;gap:2px;margin:0 -10px}
+#fields button{display:flex;align-items:center;gap:10px;border:0;background:none;border-radius:8px;padding:8px 10px;text-align:left;white-space:nowrap}
+#fields button i{width:10px;height:10px;border-radius:3px;background:var(--c);flex:none}
+#fields button span{margin-left:auto;color:var(--muted);font-size:.9rem;font-variant-numeric:tabular-nums}
+#fields button[aria-pressed=true]{background:var(--card);font-weight:650;box-shadow:inset 0 0 0 1px var(--line)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:40px;margin-bottom:14px}
+#count{margin:0;font:600 1.3rem/1.2 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em}
+.text{background:none;border:0;color:var(--link);font-weight:600;padding:8px 0;white-space:nowrap}
+#list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column}
+.who{display:flex;align-items:center;gap:10px;font-size:.95rem;font-weight:600;min-width:0}
+.who span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mono{width:34px;height:34px;border-radius:9px;background:color-mix(in srgb,var(--c) 22%,var(--card));color:var(--ink);display:grid;place-items:center;font-weight:750;flex:none}
+.job h3{font-size:1.2rem;line-height:1.22;letter-spacing:-.015em;font-weight:600;margin:14px 0 6px;overflow-wrap:anywhere;text-wrap:pretty}
+.job p{margin:0;color:var(--muted);font-size:.93rem;overflow-wrap:anywhere}
+.job .fresh{color:var(--link);font-weight:650}
+.act{display:flex;gap:8px;margin-top:auto;padding-top:18px}
+.apply{flex:1;background:var(--blue);color:#fff;border-radius:10px;height:44px;display:grid;place-items:center;font-weight:650;text-decoration:none}
+.ico{width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:none;display:grid;place-items:center;flex:none}
+.ico svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.ico[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#0c2621}.ico[aria-pressed=true] svg{fill:currentColor}
+@media(hover:hover){.apply:hover{background:#0b6b58}.ico:hover{border-color:var(--link)}#fields button:hover{background:var(--card)}.hot button:hover{color:var(--lime)}}
+#more{display:block;margin:24px auto 0;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:12px 26px;font-weight:600}
+.join{background:var(--deep);color:#fff;border-radius:20px;padding:30px;margin-top:48px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.join h2{margin:0 0 4px;font-size:1.6rem;letter-spacing:-.025em;line-height:1.15}.join p{margin:0;color:#c3dbd3}.join .cta{flex:none}
+footer{color:var(--muted);font-size:.9rem;padding-top:32px!important;padding-bottom:48px!important}
+@media(max-width:820px){
+.wrap{padding:0 18px}.top{height:66px}.lead{grid-template-columns:minmax(0,1fr);gap:0;padding:18px 0 30px}.hot{display:none}
+.page{grid-template-columns:minmax(0,1fr);gap:22px;padding-top:18px}.side{position:static;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.side>div{grid-column:1/-1;order:-1}.side h2{display:none}
+#fields{display:flex;overflow-x:auto;margin:0 -18px;padding:3px 18px;gap:8px;scrollbar-width:none}#fields button{background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}#fields button span{margin:0}
+#fields button[aria-pressed=true]{background:var(--ink);color:var(--bg)}#fields button[aria-pressed=true] span{color:inherit}
+.join{display:block;padding:24px}.join .cta{margin-top:18px}
 }
-dialog{border:0;border-radius:14px;padding:0;width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink)}
+dialog{border:0;border-radius:18px;padding:0;width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink)}
 dialog::backdrop{background:#0b1330a6}
 #join{padding:22px;display:flex;flex-direction:column;gap:14px;max-height:calc(100dvh - 24px)}
 #ask{display:flex;flex-direction:column;gap:14px;min-height:0;overflow:auto;padding:3px}
 #ask>*{flex:none}#join input{font-weight:400}
-#join h2{font-size:1.35rem;letter-spacing:-.02em}
+#join h2{margin:0;font-size:1.35rem;letter-spacing:-.02em}
 #join p{margin:0;color:var(--muted);font-size:.93rem}
 #join label.f{font-weight:600;display:grid;gap:6px}
 fieldset{border:0;padding:0;margin:0;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
@@ -76,24 +94,33 @@ legend{font-weight:600;padding:0;margin-bottom:6px}
 .row{display:flex;gap:10px;justify-content:flex-end}
 .row button{height:46px;border-radius:8px;padding:0 18px;font-weight:650;border:1px solid var(--line);background:none}
 .row .go{background:var(--blue);color:#fff;border-color:var(--blue)}.row .go:disabled{opacity:.6;cursor:default}
+#join input:not([type=checkbox],[type=radio]){width:100%;min-width:0;height:48px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:0 12px}
+#join input.sr{position:absolute;width:1px;height:1px;padding:0;border:0}
 </style>
 </head>
 <body>
-<header class="band"><div class="wrap">
-<div class="top"><span class="brand">First Role</span><button id="alerts" type="button" hidden>Get email alerts</button></div>
-<h1>Start your career at the source</h1>
+<header class="hero"><div class="wrap">
+<div class="top"><span class="brand">First Role</span><button class="cta" id="alerts" type="button" hidden>Get email alerts</button></div>
+<div class="lead"><div>
+<h1>Your first job starts here</h1>
 <p id="intro">Internships and fresher jobs in India, read directly from company career portals.</p>
+<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg><span class="sr">Search roles or companies</span><input id="q" type="search" placeholder="Search roles or companies" autocomplete="off"></label>
+</div><section class="hot" id="hot" aria-labelledby="hh" hidden><h2 id="hh">Hiring the most right now</h2><div id="hotlist"></div></section></div>
 </div></header>
 <main class="wrap">
-<form class="panel" role="search">
-<label><span class="sr">Search</span><input id="q" type="search" placeholder="Search role or company" autocomplete="off"></label>
-<label><span class="sr">City</span><select id="city"><option value="">All cities</option></select></label>
-<label><span class="sr">Type</span><select id="type"><option value="">All types</option><option value="Internship">Internships</option><option value="Fresher">Fresher jobs</option></select></label>
-</form>
-<div class="chips" id="chips" role="group" aria-label="Field of work"></div>
+<div class="page">
+<div class="side" role="search" aria-label="Filters">
+<div><h2>Field</h2><div id="fields" role="group" aria-label="Field of work"></div></div>
+<label class="f">City<select id="city"><option value="">All cities</option></select></label>
+<label class="f">Type<select id="type"><option value="">All types</option><option value="Internship">Internships</option><option value="Fresher">Fresher jobs</option></select></label>
+</div>
+<section aria-label="Open roles">
 <div class="bar"><p id="count" role="status">Loading jobs…</p><button class="text" id="clear" type="button" hidden>Clear filters</button></div>
-<ul id="list" hidden></ul>
+<ul id="list"></ul>
 <button id="more" type="button" hidden>Show more roles</button>
+</section>
+</div>
+<section class="join" id="band" hidden><div><h2>Hear about new roles by email</h2><p>Pick the companies you care about. We write only when they post something.</p></div><button class="cta" id="alerts2" type="button">Choose companies</button></section>
 </main>
 <dialog id="box" aria-labelledby="jt"><form id="join" novalidate>
 <h2 id="jt">Get email alerts</h2>
@@ -125,13 +152,19 @@ const FIELDS = [
   ['Software & IT', /\b(software|sde|engineer(ing)?|developer|backend|frontend|full.?stack|qa|quality assurance|devops|cloud|security|it|technology|robotics|hardware)\b/i],
   ['Sales & support', /\b(sales|sdr|business development|customer|client|support)\b/i]
 ];
+const COLORS = { 'HR & hiring': '#e86fa3', 'Design': '#f08a3c', 'Data & AI': '#7c6cf0', 'Product': '#e2b714', 'Marketing': '#e5533d', 'Finance & legal': '#4b8fe0', 'Software & IT': '#22a57f', 'Sales & support': '#17a7bd', 'Other': '#8a9a94', 'Saved': '#9ccc2f', '': 'var(--ink)' };
 const CITIES = [['Bengaluru', /bengaluru|bangalore/i], ['Delhi NCR', /delhi|noida|gurugram|gurgaon/i], ['Mumbai', /mumbai/i], ['Pune', /pune/i], ['Hyderabad', /hyderabad/i], ['Chennai', /chennai/i], ['Kolkata', /kolkata/i], ['Ahmedabad', /ahmedabad/i], ['Kochi', /kochi/i], ['Jaipur', /jaipur/i], ['Lucknow', /lucknow/i], ['Coimbatore', /coimbatore/i], ['Remote', /remote/i]];
 const store = { get() { try { return new Set(JSON.parse(localStorage.getItem('saved') || '[]')); } catch { return new Set(); } }, set(s) { try { localStorage.setItem('saved', JSON.stringify([...s])); } catch {} } };
-let jobs = [], field = '', shown = 25;
+const ICON = {
+  save: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg>',
+  bell: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17V10.5a6 6 0 0 1 12 0V17l1.5 1.5h-15zM10 21h4"/></svg>'
+};
+const STEP = 24;
+let jobs = [], field = '', shown = STEP;
 const saved = store.get();
 
 function ago(date) {
-  if (!+date) return 'Date not given';
+  if (!+date) return '';
   const d = Math.floor((Date.now() - date) / 864e5);
   return d < 1 ? 'Posted today' : d < 2 ? 'Posted yesterday' : d < 30 ? `Posted ${d} days ago` : 'Posted ' + date.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 }
@@ -141,43 +174,47 @@ function matches(j, ignoreField) {
     (!$('type').value || j.type === $('type').value) &&
     (ignoreField || !field || (field === 'Saved' ? saved.has(j.id) : j.field === field));
 }
-function chips() {
+function drawFields() {
   const pool = jobs.filter(j => matches(j, true));
-  const items = [['', 'All fields', pool.length], ...[...FIELDS.map(f => f[0]), 'Other'].map(f => [f, f, pool.filter(j => j.field === f).length]), ['Saved', 'Saved', pool.filter(j => saved.has(j.id)).length]];
+  const items = [['', 'All fields', pool.length], ...[...FIELDS.map(f => f[0]).sort(), 'Other'].map(f => [f, f, pool.filter(j => j.field === f).length]), ['Saved', 'Saved', pool.filter(j => saved.has(j.id)).length]];
   const focused = document.activeElement?.dataset?.field;
-  $('chips').replaceChildren(...items.filter(([v, , n]) => n || v === field || v === '').map(([v, name, n]) => {
-    const b = el('button', 'chip', name); b.type = 'button'; b.dataset.field = v; b.setAttribute('aria-pressed', v === field);
-    b.append(el('span', '', n)); b.onclick = () => { field = v; shown = 25; draw(); }; return b;
+  $('fields').replaceChildren(...items.filter(([v, , n]) => n || v === field || !v).map(([v, name, n]) => {
+    const b = el('button'); b.type = 'button'; b.dataset.field = v; b.style.setProperty('--c', COLORS[v]); b.setAttribute('aria-pressed', v === field);
+    b.append(el('i'), name, el('span', '', n)); b.onclick = () => { field = v; shown = STEP; draw(); }; return b;
   }));
-  if (focused !== undefined) [...$('chips').children].find(b => b.dataset.field === focused)?.focus();
+  if (focused !== undefined) [...$('fields').children].find(b => b.dataset.field === focused)?.focus();
 }
-function row(j) {
-  const li = el('li'), info = el('div'), h = el('h2', '', j.title), meta = el('p', 'meta'), act = el('div', 'act');
-  const mono = el('div', 'mono', (j.company.match(/[a-z0-9]/i) || ['?'])[0].toUpperCase()); mono.setAttribute('aria-hidden', 'true');
-  if (Date.now() - j.date < 3 * 864e5) h.append(el('span', 'new', 'New'));
-  meta.append(el('b', '', j.company), ` · ${j.location} · ${j.type} · ${ago(j.date)}`);
-  info.append(h, meta);
-  const s = el('button', 'save'); s.type = 'button'; s.setAttribute('aria-pressed', saved.has(j.id)); s.setAttribute('aria-label', `Save ${j.title} at ${j.company}`);
-  s.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg>';
-  s.onclick = () => { saved.has(j.id) ? saved.delete(j.id) : saved.add(j.id); store.set(saved); s.setAttribute('aria-pressed', saved.has(j.id)); field === 'Saved' ? draw() : chips(); };
-  act.append(s);
+function iconButton(name, label, action) {
+  const b = el('button', 'ico'); b.type = 'button'; b.innerHTML = ICON[name]; b.title = label[0]; b.setAttribute('aria-label', label.join(' ')); b.onclick = () => action(b); return b;
+}
+function card(j) {
+  const li = el('li', 'job'), who = el('div', 'who'), act = el('div', 'act'), when = ago(j.date);
+  li.style.setProperty('--c', COLORS[j.field]);
+  const mono = el('span', 'mono', (j.company.match(/[a-z0-9]/i) || ['?'])[0].toUpperCase()); mono.setAttribute('aria-hidden', 'true');
+  who.append(mono, el('span', '', j.company));
+  li.append(who, el('h3', '', j.title), el('p', '', `${j.location} · ${j.type}`));
+  if (when) li.append(el('p', Date.now() - j.date < 3 * 864e5 ? 'fresh' : '', when));
   if (/^https:\/\//.test(j.url)) { const a = el('a', 'apply', 'Apply'); a.href = j.url; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', `Apply: ${j.title} at ${j.company}`); act.append(a); }
-  li.append(mono, info, act); return li;
+  if (signup) act.append(iconButton('bell', ['Get alerts', `from ${j.company}`], () => openAlerts(j.id.slice(0, j.id.lastIndexOf(':')))));
+  const s = iconButton('save', ['Save', `${j.title} at ${j.company}`], b => {
+    saved.has(j.id) ? saved.delete(j.id) : saved.add(j.id); store.set(saved); b.setAttribute('aria-pressed', saved.has(j.id)); field === 'Saved' ? draw() : drawFields();
+  });
+  s.setAttribute('aria-pressed', saved.has(j.id)); act.append(s); li.append(act); return li;
 }
 function draw() {
-  chips();
-  const hits = jobs.filter(j => matches(j)), on = $('q').value || $('city').value || $('type').value || field;
+  drawFields();
+  const hits = jobs.filter(j => matches(j));
   $('count').textContent = !jobs.length ? 'No open roles right now. New ones appear here as companies post them.'
-    : hits.length ? `${hits.length} open ${hits.length === 1 ? 'role' : 'roles'}, newest first`
+    : hits.length ? `${hits.length} open ${hits.length === 1 ? 'role' : 'roles'}`
     : field === 'Saved' ? 'No saved roles here. Use the bookmark on a role to save it.' : 'No roles match. Try another city or field.';
-  $('clear').hidden = !on; $('list').hidden = !hits.length;
-  $('list').replaceChildren(...hits.slice(0, shown).map(row));
+  $('clear').hidden = !($('q').value || $('city').value || $('type').value || field);
+  $('list').replaceChildren(...hits.slice(0, shown).map(card));
   $('more').hidden = hits.length <= shown;
 }
-document.querySelector('.panel').addEventListener('input', () => { shown = 25; draw(); });
-document.querySelector('.panel').addEventListener('submit', e => e.preventDefault());
-$('clear').onclick = () => { document.querySelector('.panel').reset(); field = ''; shown = 25; draw(); $('q').focus(); };
-$('more').onclick = () => { const at = shown; shown += 25; draw(); $('list').children[at]?.querySelector('button')?.focus(); };
+['q', 'city', 'type'].forEach(id => $(id).addEventListener('input', () => { shown = STEP; draw(); }));
+$('clear').onclick = () => { $('q').value = $('city').value = $('type').value = field = ''; shown = STEP; draw(); $('q').focus(); };
+$('more').onclick = () => { const at = shown; shown += STEP; draw(); $('list').children[at]?.querySelector('a,button')?.focus(); };
+
 // --- Email alerts: choices go to a private Google Sheet, never to this public site.
 const MAX = 50, chosen = new Set();
 let signup = '', companies = null;
@@ -195,17 +232,19 @@ function listCompanies() {
 }
 const picked = () => { $('picked').textContent = chosen.size ? `${chosen.size} chosen: ${companies.filter(c => chosen.has(c.key)).map(c => c.name).join(', ')}` : 'None chosen yet'; };
 const scope = () => document.querySelector('[name=scope]:checked').value;
-$('alerts').onclick = async () => {
+async function openAlerts(key) {
+  if (key && chosen.size < MAX) chosen.add(key);
   $('ask').hidden = $('go').hidden = false; $('say').textContent = ''; $('box').showModal(); $('email').focus();
-  if (companies) { picked(); return; }
+  if (companies) { listCompanies(); picked(); return; }
   $('picked').textContent = 'Loading companies…';
   try {
     const r = await fetch('companies.json'); if (!r.ok) throw 0;
     const open = {}; jobs.forEach(j => { const k = j.id.slice(0, j.id.lastIndexOf(':')); open[k] = (open[k] || 0) + 1; });
-    companies = (await r.json()).map(c => ({ ...c, open: open[c.key] || 0 })).sort((a, b) => !!b.open - !!a.open || a.name.localeCompare(b.name));
+    companies = (await r.json()).map(c => ({ ...c, open: open[c.key] || 0 })).sort((a, b) => chosen.has(b.key) - chosen.has(a.key) || !!b.open - !!a.open || a.name.localeCompare(b.name));
     listCompanies(); picked();
   } catch { $('picked').textContent = 'Could not load the company list. Close this and try again.'; }
-};
+}
+$('alerts').onclick = $('alerts2').onclick = () => openAlerts();
 $('cq').oninput = () => companies && listCompanies();
 document.querySelectorAll('[name=scope]').forEach(r => { r.onchange = () => { $('chooser').hidden = scope() === 'all'; }; });
 $('close').onclick = () => $('box').close();
@@ -224,11 +263,17 @@ $('join').onsubmit = async e => {
   $('go').disabled = false;
 };
 fetch('jobs.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+  if (/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(d.signup)) { signup = d.signup; $('alerts').hidden = $('band').hidden = false; }
   jobs = d.jobs.map(j => ({ ...j, date: new Date(j.posted || (j.undated ? 0 : j.first_seen)), text: `${j.title} ${j.company} ${j.location}`.toLowerCase(),
     field: (FIELDS.find(f => f[1].test(j.title)) || ['Other'])[0], cities: CITIES.filter(c => c[1].test(j.location)).map(c => c[0]) })).sort((a, b) => b.date - a.date);
-  if (/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(d.signup)) { signup = d.signup; $('alerts').hidden = false; }
-  if (d.watching) $('intro').textContent = `Internships and fresher jobs in India, read directly from ${d.watching} company career portals.`;
+  if (d.watching) $('intro').textContent = `Internships and fresher jobs in India, read directly from ${d.watching.toLocaleString('en-IN')} company career portals.`;
   $('city').append(...CITIES.map(c => c[0]).filter(c => jobs.some(j => j.cities.includes(c))).map(c => el('option', '', c)));
+  const by = {}; jobs.forEach(j => { by[j.company] = (by[j.company] || 0) + 1; });
+  $('hotlist').append(...Object.entries(by).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([name, n]) => {
+    const b = el('button', '', name); b.type = 'button'; b.append(el('span', '', `${n} ${n === 1 ? 'role' : 'roles'}`));
+    b.onclick = () => { $('q').value = name; field = ''; shown = STEP; draw(); $('count').scrollIntoView({ block: 'center' }); }; return b;
+  }));
+  $('hot').hidden = !jobs.length;
   draw();
 }).catch(() => { $('count').textContent = 'Could not load jobs. Refresh the page to try again.'; });
 </script>
