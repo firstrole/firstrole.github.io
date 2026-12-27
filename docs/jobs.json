@@ -3,6 +3,94 @@
  "watching": 1127,
  "jobs": [
   {
+   "id": "workday:marvell:2604263",
+   "title": "Physical Design Intern - Master s Degree",
+   "company": "Marvell",
+   "location": "Bangalore",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Bangalore/Physical-Design-Intern--Master-s-Degree_2604263",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T10:29:23+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:marvell:2604240",
+   "title": "Solutions Intern - Systems Modeling - FPGA",
+   "company": "Marvell",
+   "location": "Hyderabad",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Hyderabad/Solutions-Intern---Systems-Modeling--FPGA-_2604240",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T10:29:23+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:marvell:2604050",
+   "title": "Analog Design Intern",
+   "company": "Marvell",
+   "location": "Bangalore",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Bangalore/Analog-Design-Intern_2604050",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T10:29:23+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:marvell:2603905",
+   "title": "Digital IC Design Intern - Master s Degree",
+   "company": "Marvell",
+   "location": "Bangalore",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Bangalore/Digital-IC-Design-Intern---Master-s-Degree_2603905",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T10:29:23+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:marvell:2603868",
+   "title": "Software Engineer Intern - Master s Degree",
+   "company": "Marvell",
+   "location": "Bangalore",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Bangalore/Software-Engineer-Intern---Master-s-Degree_2603868",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T10:29:23+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:marvell:2603817",
+   "title": "Assembly and Test Capacity Planning Intern",
+   "company": "Marvell",
+   "location": "IN - Bangalore",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/IN---Bangalore/Assembly-and-Test-Capacity-Planning-Intern_2603817",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T10:29:23+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:marvell:2603753",
+   "title": "Design Verification Intern - Master s Degree",
+   "company": "Marvell",
+   "location": "Bangalore",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Bangalore/Design-Verification-Intern---Master-s-Degree_2603753",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T10:29:23+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:curriculumassociates:JR05884",
+   "title": "Intern - Software Engineer",
+   "company": "Curriculumassociates",
+   "location": "Bangalore India",
+   "url": "https://curriculumassociates.wd5.myworkdayjobs.com/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T10:29:23+00:00",
+   "undated": true
+  },
+  {
    "id": "workday:salesforce:JR369932",
    "title": "Summer 2027 Intern - Technical Support",
    "company": "Salesforce",
