@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Role: internships and fresher jobs</title>
+<meta name="description" content="Internships and fresher jobs, read directly from company career portals.">
+<style>
+:root{--ink:#17233c;--muted:#5a657c;--line:#d8deea;--bg:#f4f6fb;--card:#fff;--blue:#2148c7;--sun:#ffc531}
+@media(prefers-color-scheme:dark){:root{--ink:#e9edf7;--muted:#a3aec6;--line:#2d3954;--bg:#0f1729;--card:#172138;--blue:#9db4ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main,header{max-width:820px;margin:auto;padding:0 20px}
+header{padding-top:48px}
+h1{font-size:clamp(2rem,6vw,3.1rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 12px;max-width:15ch;text-wrap:balance}
+p{color:var(--muted);margin:0;max-width:56ch}
+#alerts{display:inline-block;margin-top:20px;background:var(--sun);color:#17233c;font-weight:650;padding:11px 18px;border-radius:8px;text-decoration:none}
+#alerts[hidden]{display:none}
+form{display:grid;grid-template-columns:1fr auto auto;gap:10px;margin:32px 0 12px}
+input,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-width:0;width:100%}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#count{font-size:.9rem}
+ul{list-style:none;margin:12px 0 60px;padding:0;background:var(--card);border:1px solid var(--line);border-radius:12px}
+li{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:16px 18px}
+li+li{border-top:1px solid var(--line)}
+h2{font-size:1.05rem;line-height:1.35;margin:0;overflow-wrap:anywhere}
+.meta{font-size:.9rem}
+.new{background:var(--sun);color:#17233c;font-size:.75rem;font-weight:700;border-radius:4px;padding:2px 6px;margin-left:8px}
+li a{color:var(--blue);font-weight:650;white-space:nowrap;padding:10px 0}
+@media(max-width:560px){form{grid-template-columns:1fr 1fr}form label:first-child{grid-column:1/-1}header{padding-top:32px}}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+</style>
+</head>
+<body>
+<header>
+<h1>Internships and fresher jobs, straight from the source</h1>
+<p>Every role comes from the company's own career portal, and you apply there.</p>
+<a id="alerts" hidden>Get email alerts</a>
+</header>
+<main>
+<form>
+<label><span class="sr">Search</span><input id="q" type="search" placeholder="Role, company or city"></label>
+<label><span class="sr">Type</span><select id="type"><option value="">All types</option><option>Internship</option><option>Fresher</option></select></label>
+<label><span class="sr">Company</span><select id="company"><option value="">All companies</option></select></label>
+</form>
+<p id="count" role="status">Loading jobs…</p>
+<ul id="list" hidden></ul>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+let jobs = [];
+function draw() {
+  const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+  const hits = jobs.filter(j => {
+    const text = `${j.title} ${j.company} ${j.location}`.toLowerCase();
+    return words.every(w => text.includes(w)) &&
+      (!$('type').value || j.type === $('type').value) && (!$('company').value || j.company === $('company').value);
+  });
+  $('count').textContent = !jobs.length ? 'No open roles right now. New ones appear here as companies post them.'
+    : hits.length ? `${hits.length} open ${hits.length === 1 ? 'role' : 'roles'}` : 'No roles match. Try a different search or filter.';
+  $('list').hidden = !hits.length;
+  $('list').replaceChildren(...hits.map(j => {
+    const li = el('li', ''), info = el('div', ''), h = el('h2', j.title);
+    const date = new Date(j.posted || j.first_seen);
+    if (Date.now() - date < 48 * 3600e3) h.append(el('span', 'New', 'new'));
+    info.append(h, el('p', [j.company, j.location, j.type, date.toLocaleDateString(undefined, {day: 'numeric', month: 'short', year: 'numeric'})].filter(Boolean).join(' · '), 'meta'));
+    li.append(info);
+    if (/^https:\/\//.test(j.url)) {
+      const a = el('a', 'Apply'); a.href = j.url; a.target = '_blank'; a.rel = 'noopener';
+      a.setAttribute('aria-label', `Apply: ${j.title} at ${j.company}`); li.append(a);
+    }
+    return li;
+  }));
+}
+document.querySelector('form').addEventListener('input', draw);
+document.querySelector('form').addEventListener('submit', e => e.preventDefault());
+fetch('jobs.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+  jobs = d.jobs;
+  if (/^https:\/\//.test(d.signup)) { $('alerts').href = d.signup; $('alerts').hidden = false; }
+  $('company').append(...[...new Set(jobs.map(j => j.company))].sort().map(c => el('option', c)));
+  draw();
+}).catch(() => { $('count').textContent = 'Could not load jobs. Refresh the page to try again.'; });
+</script>
+</body>
+</html>

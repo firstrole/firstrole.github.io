@@ -1,0 +1,14 @@
+{
+  "email_signup_url": "",
+  "alert_companies": [],
+  "locations": ["India", "Bengaluru", "Bangalore", "Hyderabad", "Pune", "Mumbai", "Chennai", "Delhi", "Gurugram", "Gurgaon", "Noida", "Kolkata", "Ahmedabad", "Kochi", "Jaipur", "Indore"],
+  "companies": [
+    {"name": "Karya", "portal": "greenhouse", "id": "karya"},
+    {"name": "Enterpret", "portal": "greenhouse", "id": "enterpret"},
+    {"name": "Groww", "portal": "greenhouse", "id": "groww"},
+    {"name": "Scopely", "portal": "greenhouse", "id": "scopely"},
+    {"name": "Stripe", "portal": "greenhouse", "id": "stripe"},
+    {"name": "Paytm", "portal": "lever", "id": "paytm"},
+    {"name": "Ramp", "portal": "ashby", "id": "ramp"}
+  ]
+}
