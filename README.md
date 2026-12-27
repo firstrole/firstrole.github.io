@@ -1,6 +1,6 @@
 # Internship alerts
 
-Checks company career portals about every 10 minutes, lists internship and fresher
+Checks about 750 company career portals and lists internship and fresher
 roles on a website, and emails new ones to your subscribers.
 
 ## Put it online
@@ -8,20 +8,32 @@ roles on a website, and emails new ones to your subscribers.
 1. Create a **public** GitHub repository and upload everything in this folder,
    including the hidden `.github` folder.
 2. In **Settings > Pages**, set **Source** to **GitHub Actions**.
-3. Use a Gmail account for sending, ideally a new one just for this. Turn on 2-Step
-   Verification, then create an app password at https://myaccount.google.com/apppasswords.
-4. In **Settings > Secrets and variables > Actions**, add three repository secrets:
-   - `EMAIL_ADDRESS`: the Gmail address that sends alerts
-   - `EMAIL_APP_PASSWORD`: the app password, not your normal password
-   - `ALERT_EMAILS`: who gets alerts, separated by commas
-   Keep these out of the files, because the repository is public.
-5. Optional: to show a "Get email alerts" button, make a sign-up form (Google Forms
-   works) and put its link in `email_signup_url` in `config.json`.
-6. Open **Actions > Check career portals > Run workflow**. The site link appears
+3. Set up email alerts (next section), or skip them for now.
+4. Open **Actions > Check career portals > Run workflow**. The site link appears
    on the finished run.
 
+## Set up email alerts
+
+Visitors enter their email and pick companies on the site. Addresses are kept in your
+private Google Sheet, never in this public repository.
+
+1. On a computer, open https://script.new to start a new Apps Script project.
+2. Delete what is there and paste in everything from `apps-script/Code.gs`. Check that
+   `SITE` near the top is your website link. Save.
+3. Choose **setup** in the toolbar and press **Run**. This creates a private sheet named
+   "First Role subscribers" in your Google Drive. Allow the permissions. Copy the
+   secret from the execution log.
+4. **Deploy > New deployment > Web app**. Execute as **Me**, access **Anyone**. Copy the
+   web app link, which ends in `/exec`.
+5. In GitHub, add a repository secret named `ALERT_SECRET` with the secret from step 3
+   (**Settings > Secrets and variables > Actions**).
+6. In `config.json`, set `signup_url` to the link from step 4. Run the workflow.
+
+If you change the script later, use **Deploy > Manage deployments > Edit > New version**,
+so that the link stays the same.
+
 The first read of each company fills the website without sending alerts. After that,
-every new role is emailed once (or only those from the companies you choose below).
+every new role is emailed once to the people who chose that company.
 
 ## Add a company
 
@@ -33,23 +45,14 @@ Open the company's careers page, click a job, and look at the link:
 | `jobs.lever.co/acme/...` | `lever` | `acme` |
 | `jobs.ashbyhq.com/acme/...` | `ashby` | `acme` |
 
-Add a line to `companies` in `config.json`. Companies on other portals need their own
+Add a line to `companies` in `config.json`. The large built-in list is in `companies.json`. Companies on other portals need their own
 reader function in `fetch_jobs.py`; check the site's terms first.
 
-## Add or remove subscribers
+## Subscribers
 
-Update the `ALERT_EMAILS` secret. GitHub never shows its current value, so keep your own
-private copy of the list. Only add people who asked for alerts, and remove anyone who
-replies "unsubscribe". Form sign-ups are not added automatically.
-
-## Get alerts for specific companies only
-
-List the company names in `alert_companies` in `config.json`, spelled as in `companies`:
-
-    "alert_companies": ["Paytm", "Stripe"],
-
-Only these send email alerts. The website still lists every company. Use `[]` to get
-alerts for all. This applies to everyone on the email list.
+Everyone confirms by email before getting alerts, and every email has a link that stops
+alerts and deletes the address. The list is in the Google Sheet, on the `Subscribers` tab.
+To remove someone yourself, delete their row. Keep the sheet private.
 
 ## Change the location
 
@@ -64,8 +67,16 @@ Edit `locations` in `config.json`. Use `[]` for worldwide. After widening it, de
 
 ## Limits
 
-- Gmail caps how many emails an account can send per day. For hundreds of subscribers,
-  use an email service; set the `SMTP_HOST` secret if it accepts the same login style.
+- Companies with open roles are read on every run (about every 10 minutes). The rest take
+  turns, about once an hour.
+- Only portals on Greenhouse, Lever and Ashby are covered.
+- A free Gmail account can send about 100 script emails a day, including confirmations.
+  Alerts over the limit wait and go out when it resets, for up to 3 days.
 - GitHub can start scheduled runs late, so alerts take minutes and sometimes longer.
 - Roles are matched by job title (plus job type on Lever and Ashby), so a fresher role
   with an ordinary title such as "Software Engineer" is missed.
+
+## Credits
+
+The company list was built from https://github.com/Feashliaa/job-board-aggregator
+(MIT License, Copyright (c) 2026 Riley Dorrington).
