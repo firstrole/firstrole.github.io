@@ -1,6 +1,47 @@
 {
- "signup": "",
+ "signup": "https://script.google.com/macros/s/AKfycbzBSjAt4ZC-Ip0ItYDpHgFSd3DsdAst_gcgmM9w9Z40XdVWfd8_7bdWTKi-rZM8MVJS/exec",
+ "watching": 751,
  "jobs": [
+  {
+   "id": "greenhouse:gleanwork:4766971005",
+   "title": "CA Industrial Trainee",
+   "company": "Glean",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4766971005",
+   "posted": "2026-12-24T01:41:14-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:rubrik:8506024",
+   "title": "Product Management Intern",
+   "company": "Rubrik Job Board",
+   "location": "Bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+   "posted": "2026-12-24T00:45:12-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:prodigal:5334232007",
+   "title": "Founder's Office Intern (Talent)",
+   "company": "Prodigal",
+   "location": "Mumbai",
+   "url": "https://job-boards.greenhouse.io/prodigal/jobs/5334232007",
+   "posted": "2026-12-22T05:00:15-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:cloudsek:6251277004",
+   "title": "Security Researcher - Intern",
+   "company": "CloudSEK",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004",
+   "posted": "2026-12-21T03:17:41-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
   {
    "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
    "title": "Intern - Business Growth(Broking) - Paytm Money",
@@ -10,6 +51,16 @@
    "posted": "2026-12-18T08:16:39.080000+00:00",
    "type": "Internship",
    "first_seen": "2026-12-27T06:40:29+00:00"
+  },
+  {
+   "id": "lever:paytmpayments:fe112581-7743-4bef-ac50-e90f490d7b9a",
+   "title": "Intern - Legal - Noida",
+   "company": "Paytm Payments",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytmpayments/fe112581-7743-4bef-ac50-e90f490d7b9a",
+   "posted": "2026-12-18T07:56:49.507000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
   },
   {
    "id": "lever:paytm:572e7bf8-6a5b-4393-b550-f66fa409fb02",
@@ -22,14 +73,64 @@
    "first_seen": "2026-12-27T06:40:29+00:00"
   },
   {
+   "id": "lever:paytmpayments:aadece3c-3bfe-4ebe-a69b-db3b1cb847f3",
+   "title": "Onboarding/ BGV Intern - Noida",
+   "company": "Paytm Payments",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytmpayments/aadece3c-3bfe-4ebe-a69b-db3b1cb847f3",
+   "posted": "2026-12-16T05:43:20.536000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
    "id": "greenhouse:scopely:5495176008",
-   "title": "Intern  Art - Royal Lounge Casino",
+   "title": "Intern Art - Royal Lounge Casino",
    "company": "Scopely",
    "location": "IN - Bangalore, India",
    "url": "https://job-boards.greenhouse.io/scopely/jobs/5495176008?gh_jid=5495176008",
    "posted": "2026-12-10T00:19:50-05:00",
    "type": "Internship",
    "first_seen": "2026-12-27T06:40:29+00:00"
+  },
+  {
+   "id": "ashby:span:74c2553f-e6c1-4f6d-a6f0-6e4ccf703739",
+   "title": "Intern - Finance",
+   "company": "Span",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739",
+   "posted": "2026-12-08T09:02:23.598+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:sambanovasystems:6271382004",
+   "title": "Cloud Platform Engineer Intern (India)",
+   "company": "SambaNova",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004",
+   "posted": "2026-12-04T11:35:18-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:paytmpayments:38d87551-9ce3-498b-82ae-42a404b8ec3c",
+   "title": "Growth Intern - Noida/Gurgaon",
+   "company": "Paytm Payments",
+   "location": "Noida, Uttar Pradesh; Gurugram, Haryana",
+   "url": "https://jobs.lever.co/paytmpayments/38d87551-9ce3-498b-82ae-42a404b8ec3c",
+   "posted": "2026-12-04T09:39:23.432000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:zeeco:a3a549e6-9c58-4dac-beba-3d34594de473",
+   "title": "Management Trainee - Chartered Accountant (Manufacturing / Oil and Gas)",
+   "company": "Zeeco",
+   "location": "Mumbai, Maharashtra",
+   "url": "https://jobs.lever.co/zeeco/a3a549e6-9c58-4dac-beba-3d34594de473",
+   "posted": "2026-12-01T13:40:54.548000+00:00",
+   "type": "Fresher",
+   "first_seen": "2026-12-27T07:10:08+00:00"
   },
   {
    "id": "lever:paytm:7da888f0-9a71-4941-a0c9-db906eb89447",
@@ -42,14 +143,154 @@
    "first_seen": "2026-12-27T06:40:29+00:00"
   },
   {
+   "id": "greenhouse:cloudsek:6272366004",
+   "title": "Customer Threat Advisor - Intern (Offensive)",
+   "company": "CloudSEK",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004",
+   "posted": "2026-11-27T06:01:58-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:cloudsek:6272361004",
+   "title": "Product Specialist - Intern",
+   "company": "CloudSEK",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272361004",
+   "posted": "2026-11-27T05:48:38-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:zeta:331526ff-cb2d-4b93-a812-ff37ebb7edc2",
+   "title": "Intern - People Partner",
+   "company": "Zeta",
+   "location": "Bangalore - DD",
+   "url": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2",
+   "posted": "2026-11-26T06:40:13.601000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:dozee:a6415d88-88a1-4e35-bf39-a8ae99d363c8",
+   "title": "Associate- Customer Success - Intern",
+   "company": "Dozee",
+   "location": "Mumbai",
+   "url": "https://jobs.lever.co/dozee/a6415d88-88a1-4e35-bf39-a8ae99d363c8",
+   "posted": "2026-11-25T10:32:41.693000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
    "id": "lever:paytm:088a2cf3-101d-4ce8-91a7-880551d9cfd1",
-   "title": "Talent Acquisition Intern- Product  hiring",
+   "title": "Talent Acquisition Intern- Product hiring",
    "company": "Paytm",
    "location": "Noida, Uttar Pradesh",
    "url": "https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1",
    "posted": "2026-11-25T07:07:37.669000+00:00",
    "type": "Internship",
    "first_seen": "2026-12-27T06:40:29+00:00"
+  },
+  {
+   "id": "lever:dozee:f23abf49-407b-4776-801e-a07c83655d5e",
+   "title": "Associate- Customer Success - Intern",
+   "company": "Dozee",
+   "location": "Lucknow",
+   "url": "https://jobs.lever.co/dozee/f23abf49-407b-4776-801e-a07c83655d5e",
+   "posted": "2026-11-20T08:43:33.682000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:landor:8398450",
+   "title": "Springboard Internship - Creative 2D",
+   "company": "Landor",
+   "location": "Delhi",
+   "url": "https://job-boards.greenhouse.io/landor/jobs/8398450",
+   "posted": "2026-11-18T23:48:59-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:landor:8354831",
+   "title": "Springboard Internship - Client Services",
+   "company": "Landor",
+   "location": "Delhi",
+   "url": "https://job-boards.greenhouse.io/landor/jobs/8354831",
+   "posted": "2026-11-17T00:51:04-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:landor:8354827",
+   "title": "Springboard Internship - Architecture",
+   "company": "Landor",
+   "location": "Mumbai",
+   "url": "https://job-boards.greenhouse.io/landor/jobs/8354827",
+   "posted": "2026-11-17T00:49:15-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "ashby:secfix:583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+   "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+   "company": "Secfix",
+   "location": "Remote - India",
+   "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+   "posted": "2026-11-06T19:16:58.144+00:00",
+   "type": "Fresher",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "ashby:secfix:59670476-4f25-48a3-a11e-66c7a72416bf",
+   "title": "GTM Engineer (Fresh grad, India)",
+   "company": "Secfix",
+   "location": "Remote - India",
+   "url": "https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf",
+   "posted": "2026-11-06T19:16:38.271+00:00",
+   "type": "Fresher",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:landor:8349400",
+   "title": "Springboard Internship - Creative 2D",
+   "company": "Landor",
+   "location": "Mumbai",
+   "url": "https://job-boards.greenhouse.io/landor/jobs/8349400",
+   "posted": "2026-11-04T04:11:24-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:landor:8349420",
+   "title": "Springboard Internship - Strategy",
+   "company": "Landor",
+   "location": "Mumbai",
+   "url": "https://job-boards.greenhouse.io/landor/jobs/8349420",
+   "posted": "2026-11-04T04:07:03-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:rubrik:8345283",
+   "title": "Product Management Intern",
+   "company": "Rubrik Job Board",
+   "location": "Bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+   "posted": "2026-11-04T02:36:47-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:prodigal:5284033007",
+   "title": "People Ops Intern",
+   "company": "Prodigal",
+   "location": "Mumbai",
+   "url": "https://job-boards.greenhouse.io/prodigal/jobs/5284033007",
+   "posted": "2026-11-04T01:45:07-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
   },
   {
    "id": "greenhouse:karya:5469564008",
@@ -62,6 +303,26 @@
    "first_seen": "2026-12-27T06:40:29+00:00"
   },
   {
+   "id": "ashby:hirehangar:886f2cd0-2782-483b-9308-9f885f60165c",
+   "title": "Graphic Design Intern",
+   "company": "Hirehangar",
+   "location": "India",
+   "url": "https://jobs.ashbyhq.com/hirehangar/886f2cd0-2782-483b-9308-9f885f60165c",
+   "posted": "2026-10-28T17:15:08.303+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:fampay:213870db-ddfd-4519-9a57-54691d89cca5",
+   "title": "People Operations Intern",
+   "company": "FamPay",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
+   "posted": "2026-10-27T10:14:48.462000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
    "id": "lever:paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7",
    "title": "Talent Acquisition Intern - IT Recruitment",
    "company": "Paytm",
@@ -70,6 +331,26 @@
    "posted": "2026-10-20T06:18:18.447000+00:00",
    "type": "Internship",
    "first_seen": "2026-12-27T06:40:29+00:00"
+  },
+  {
+   "id": "lever:paytmpayments:72d00195-7eeb-41df-8d67-e438c898fd92",
+   "title": "Intern:Intern:Talent Aquisition:bengaluru",
+   "company": "Paytm Payments",
+   "location": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/paytmpayments/72d00195-7eeb-41df-8d67-e438c898fd92",
+   "posted": "2026-10-20T05:34:30.703000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:paytmpayments:df210a74-6e70-4ab8-95fc-67c9df26abb1",
+   "title": "Intern:Intern:Talent Aquisition:Noida",
+   "company": "Paytm Payments",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytmpayments/df210a74-6e70-4ab8-95fc-67c9df26abb1",
+   "posted": "2026-10-20T05:33:27.343000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
   },
   {
    "id": "lever:paytm:6d7551f7-34c3-46a2-a4e4-18b29f15338c",
@@ -92,6 +373,46 @@
    "first_seen": "2026-12-27T06:40:29+00:00"
   },
   {
+   "id": "lever:ion:83539ab9-431f-43e3-9179-f891eeb16db9",
+   "title": "Technical Product Analyst, 2027 Leadership Development Program, ION Group, India",
+   "company": "ION",
+   "location": "Noida; Mumbai; Pune",
+   "url": "https://jobs.lever.co/ion/83539ab9-431f-43e3-9179-f891eeb16db9",
+   "posted": "2026-09-30T13:52:04.716000+00:00",
+   "type": "Fresher",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:ion:6f66cbb4-c882-4234-b84e-68baea56e1ea",
+   "title": "Software Developer, 2027 Leadership Development Program, ION Group, India",
+   "company": "ION",
+   "location": "Noida; Mumbai; Pune; Hyderabad; Gurugram",
+   "url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
+   "posted": "2026-09-30T13:40:57.571000+00:00",
+   "type": "Fresher",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:towerresearchcapital:8239067",
+   "title": "HR Intern",
+   "company": "Tower Research Capital",
+   "location": "Gurgaon",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8239067",
+   "posted": "2026-09-29T02:39:03-04:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:instawork:4712960006",
+   "title": "Quality Check Intern - Hardware",
+   "company": "Instawork",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/instawork/jobs/4712960006",
+   "posted": "2026-09-15T00:07:25-04:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
    "id": "lever:paytm:36f0fe45-a771-4f97-aac1-0a9ca1d73f18",
    "title": "Talent Acquisition Intern - Noida",
    "company": "Paytm",
@@ -112,6 +433,66 @@
    "first_seen": "2026-12-27T06:40:29+00:00"
   },
   {
+   "id": "greenhouse:rubrik:8166537",
+   "title": "Software Engineer (CPD) - Winter Intern",
+   "company": "Rubrik Job Board",
+   "location": "Bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
+   "posted": "2026-09-06T08:47:22-04:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:bursonglobalcareers:5413742008",
+   "title": "Public Relation Intern",
+   "company": "Burson",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://www.bursonglobal.com/careers/jobs?gh_jid=5413742008",
+   "posted": "2026-09-03T02:06:31-04:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:paytmpayments:c458a548-7639-4dbe-9de6-d7dad2ae9754",
+   "title": "HR recruitment - Intern",
+   "company": "Paytm Payments",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytmpayments/c458a548-7639-4dbe-9de6-d7dad2ae9754",
+   "posted": "2026-08-26T08:03:34.524000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:dozee:81a2044f-f802-4850-830e-aed3d4133bf4",
+   "title": "Associate- Customer Success - Intern",
+   "company": "Dozee",
+   "location": "Jaipur",
+   "url": "https://jobs.lever.co/dozee/81a2044f-f802-4850-830e-aed3d4133bf4",
+   "posted": "2026-08-21T07:30:30.359000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "ashby:shift:87c46823-0571-4eeb-8942-f3c7e35def2e",
+   "title": "Trainee Analyst",
+   "company": "Shift",
+   "location": "India",
+   "url": "https://jobs.ashbyhq.com/shift/87c46823-0571-4eeb-8942-f3c7e35def2e",
+   "posted": "2026-08-20T06:00:37.923+00:00",
+   "type": "Fresher",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:instawork:4706444006",
+   "title": "Hardware Intern — Robotics & AI",
+   "company": "Instawork",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/instawork/jobs/4706444006",
+   "posted": "2026-08-19T02:00:51-04:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
    "id": "greenhouse:enterpret:7847134003",
    "title": "[Backend, Onsite] Software Engineering Intern",
    "company": "Enterpret",
@@ -120,6 +501,46 @@
    "posted": "2026-08-10T05:52:34-04:00",
    "type": "Internship",
    "first_seen": "2026-12-27T06:40:29+00:00"
+  },
+  {
+   "id": "greenhouse:freshprints:6130499004",
+   "title": "Inside Sales Intern",
+   "company": "Fresh Prints",
+   "location": "India (Remote)",
+   "url": "https://job-boards.greenhouse.io/freshprints/jobs/6130499004",
+   "posted": "2026-07-30T05:26:23-04:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:cloudsek:6115382004",
+   "title": "Security Consultant Intern",
+   "company": "CloudSEK",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6115382004",
+   "posted": "2026-07-14T09:46:45-04:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:five9:6105888004",
+   "title": "Apprentice- HR",
+   "company": "Five9",
+   "location": "India, Bengaluru (Hybrid)",
+   "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6105888004",
+   "posted": "2026-07-01T10:47:05-04:00",
+   "type": "Fresher",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:paytmpayments:bd9efaed-46c6-49ff-a2ba-7ffc174b4a1a",
+   "title": "Human Resources-Intern- Noida",
+   "company": "Paytm Payments",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytmpayments/bd9efaed-46c6-49ff-a2ba-7ffc174b4a1a",
+   "posted": "2026-07-01T05:21:13.714000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
   },
   {
    "id": "greenhouse:scopely:5256167008",
@@ -132,6 +553,16 @@
    "first_seen": "2026-12-27T06:40:29+00:00"
   },
   {
+   "id": "greenhouse:instawork:4686783006",
+   "title": "HR Intern",
+   "company": "Instawork",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/instawork/jobs/4686783006",
+   "posted": "2026-06-04T09:41:25-04:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
    "id": "greenhouse:enterpret:7723230003",
    "title": "Machine Learning Intern",
    "company": "Enterpret",
@@ -140,6 +571,126 @@
    "posted": "2026-05-04T08:20:15-04:00",
    "type": "Internship",
    "first_seen": "2026-12-27T06:40:29+00:00"
+  },
+  {
+   "id": "greenhouse:instawork:4651150006",
+   "title": "Trainer Intern",
+   "company": "Instawork",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/instawork/jobs/4651150006",
+   "posted": "2026-02-04T04:35:48-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:instawork:4646670006",
+   "title": "IT Intern – Gadget & Tech Support Operations",
+   "company": "Instawork",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/instawork/jobs/4646670006",
+   "posted": "2026-01-21T09:20:04-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:instawork:4646658006",
+   "title": "Inventory Management Intern",
+   "company": "Instawork",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/instawork/jobs/4646658006",
+   "posted": "2026-01-21T09:06:31-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:bursonglobalcareers:5042336008",
+   "title": "DEI / LGBTQIA + Person with disability - Public Relations Intern",
+   "company": "Burson",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://www.bursonglobal.com/careers/jobs?gh_jid=5042336008",
+   "posted": "2025-12-19T01:52:49-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:mactores:e712a6b3-4227-471e-83b2-6d5698197372",
+   "title": "Sales Operations (Intern)",
+   "company": "Mactores",
+   "location": "Mumbai, MH",
+   "url": "https://jobs.lever.co/mactores/e712a6b3-4227-471e-83b2-6d5698197372",
+   "posted": "2025-11-18T08:54:39.457000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:instawork:4618554006",
+   "title": "Operations Management Intern",
+   "company": "Instawork",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/instawork/jobs/4618554006",
+   "posted": "2025-11-15T00:40:52-05:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:instawork:4590775006",
+   "title": "QA Interns || Robotics",
+   "company": "Instawork",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/instawork/jobs/4590775006",
+   "posted": "2025-08-07T07:11:23-04:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:paytmpayments:839f3390-40f1-4bc5-9534-aa429de2ab57",
+   "title": "Intern - Secretarial Compliance - 598",
+   "company": "Paytm Payments",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytmpayments/839f3390-40f1-4bc5-9534-aa429de2ab57",
+   "posted": "2025-07-11T09:05:10.490000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:drivetrain:bc1c17bc-86ac-4f00-a1e3-0eb85aae4fdc",
+   "title": "Engineering Intern – Gen AI for FP&A Platform",
+   "company": "Drivetrain",
+   "location": "India",
+   "url": "https://jobs.lever.co/drivetrain/bc1c17bc-86ac-4f00-a1e3-0eb85aae4fdc",
+   "posted": "2025-06-08T16:29:18.123000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "greenhouse:konradgroup:6084536003",
+   "title": "Mobile Developer (Entry Level)",
+   "company": "Konrad",
+   "location": "Gurgaon",
+   "url": "https://www.konrad.com/careers/job/6084536003?gh_jid=6084536003",
+   "posted": "2024-08-09T16:46:54-04:00",
+   "type": "Fresher",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:omnidesigntech:bc18b85d-b2ed-4428-aacc-75ffc7e3ea65",
+   "title": "Analog/Mixed-Signal IC Design Engineering Intern",
+   "company": "Omni Design",
+   "location": "Bangalore",
+   "url": "https://jobs.lever.co/omnidesigntech/bc18b85d-b2ed-4428-aacc-75ffc7e3ea65",
+   "posted": "2022-01-06T17:58:37.988000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "lever:mactores:c07a755d-b087-4737-b853-2d5b8e17800b",
+   "title": "HR Recruitment (Intern)",
+   "company": "Mactores",
+   "location": "Mumbai, MH",
+   "url": "https://jobs.lever.co/mactores/c07a755d-b087-4737-b853-2d5b8e17800b",
+   "posted": "2021-03-08T08:19:10.986000+00:00",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:10:08+00:00"
   }
  ]
 }
