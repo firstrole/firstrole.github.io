@@ -124,6 +124,10 @@
   "name": "Aleph"
  },
  {
+  "key": "workday:alfalaval",
+  "name": "Alfalaval"
+ },
+ {
   "key": "lever:alifsemi",
   "name": "Alifsemi"
  },
@@ -2072,6 +2076,10 @@
   "name": "New Relic"
  },
  {
+  "key": "workday:newperkinelmer",
+  "name": "Newperkinelmer"
+ },
+ {
   "key": "greenhouse:highmetric",
   "name": "NewRocket"
  },
@@ -2840,6 +2848,10 @@
   "name": "Spaulding Ridge"
  },
  {
+  "key": "workday:spectris",
+  "name": "Spectris"
+ },
+ {
   "key": "greenhouse:speechify",
   "name": "Speechify"
  },
@@ -3246,6 +3258,10 @@
  {
   "key": "workday:weg",
   "name": "Weg"
+ },
+ {
+  "key": "workday:wiley",
+  "name": "Wiley"
  },
  {
   "key": "greenhouse:winhomeinspection",

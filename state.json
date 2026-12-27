@@ -756,6 +756,7 @@
   "workday:acronis",
   "workday:alation",
   "workday:albemarle",
+  "workday:alfalaval",
   "workday:altapm",
   "workday:alteryx",
   "workday:ansira",
@@ -830,6 +831,7 @@
   "workday:mymoose",
   "workday:nature",
   "workday:ncratleos",
+  "workday:newperkinelmer",
   "workday:novonesis",
   "workday:o9solutions",
   "workday:ohmium",
@@ -849,6 +851,7 @@
   "workday:salesforce",
   "workday:sandvik",
   "workday:schreiberfoods",
+  "workday:spectris",
   "workday:sulzer",
   "workday:syneoshealth",
   "workday:tbc",
@@ -861,6 +864,7 @@
   "workday:usbank",
   "workday:verizon",
   "workday:weg",
+  "workday:wiley",
   "workday:wri"
  ],
  "seen": [
