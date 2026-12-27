@@ -6,18 +6,18 @@ import html
 import json
 import os
 import re
-import smtplib
+import urllib.error
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
-from email.message import EmailMessage
-from email.utils import formataddr
 from pathlib import Path
 
 ROOT = Path(__file__).parent
+GROUPS = 6  # companies without open roles are read once every 6 runs (about hourly)
 INTERN = re.compile(r"\b(interns?|internships?|co-?op|industrial trainee)\b", re.I)
 FRESHER = re.compile(
-    r"\b(freshers?|trainees?|apprentices?|apprenticeship|new grads?|new graduates?|"
+    r"\b(freshers?|fresh grad(uate)?s?|campus|leadership development program(me)?|trainees?|apprentices?|apprenticeship|new grads?|new graduates?|"
     r"recent graduates?|graduate (engineer|program(me)?|analyst|associate|developer)|"
     r"university grad(uate)?s?|campus hire|entry[- ]level)\b", re.I)
 SENIOR = re.compile(r"\b(senior|sr|staff|principal|director|head|lead|manager|recruiter)\b", re.I)
@@ -38,18 +38,20 @@ def classify(title, employment=""):
     return None
 
 
-def location_ok(location, wanted):
-    if not wanted or location.strip().lower() == "remote":
-        return True
-    return any(re.search(rf"\b{re.escape(w)}\b", location, re.I) for w in wanted)
+def matching_places(location, wanted):
+    """Keep only the wanted places from 'London; Pune; Delhi'. Empty string = no match."""
+    if not wanted:
+        return location or "Not stated"
+    pattern = re.compile(r"\b(" + "|".join(map(re.escape, wanted)) + r")\b", re.I)
+    return "; ".join(p.strip() for p in location.split(";") if pattern.search(p))
 
 
-# --- one reader per portal type: yields id, title, location, url, posted, employment
+# --- one reader per portal type: yields id, title, location, url, posted, employment, company
 
 def greenhouse(data):
     for j in data["jobs"]:
         yield (j["id"], j["title"], (j.get("location") or {}).get("name") or "",
-               j["absolute_url"], j.get("first_published"), "")
+               j["absolute_url"], j.get("first_published"), "", j.get("company_name"))
 
 
 def lever(data):
@@ -62,7 +64,7 @@ def lever(data):
         if posted:
             posted = datetime.fromtimestamp(posted / 1000, timezone.utc).isoformat()
         yield (j["id"], j["text"], "; ".join(places), j["hostedUrl"], posted,
-               c.get("commitment") or "")
+               c.get("commitment") or "", None)
 
 
 def ashby(data):
@@ -72,7 +74,7 @@ def ashby(data):
         places = [j.get("location") or ""]
         places += [s.get("location") or "" for s in j.get("secondaryLocations") or []]
         yield (j["id"], j["title"], "; ".join(filter(None, places)), j["jobUrl"],
-               j.get("publishedAt"), j.get("employmentType") or "")
+               j.get("publishedAt"), j.get("employmentType") or "", None)
 
 
 PORTALS = {
@@ -82,9 +84,11 @@ PORTALS = {
 }
 
 
-def http_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "internship-alerts/1.0"})
-    with urllib.request.urlopen(req, timeout=40) as r:
+def http_json(url, payload=None):
+    body = json.dumps(payload).encode() if payload is not None else None
+    req = urllib.request.Request(url, data=body, headers={
+        "User-Agent": "internship-alerts/1.0", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=120 if body else 40) as r:
         return json.load(r)
 
 
@@ -94,51 +98,38 @@ def company_key(company):
 
 def read_company(company, wanted):
     url, reader = PORTALS[company["portal"]]
-    jobs = []
-    for jid, title, location, link, posted, employment in reader(http_json(url.format(company["id"]))):
+    jobs, name = [], company.get("name")
+    data = http_json(url.format(urllib.parse.quote(company["id"])))
+    for jid, title, location, link, posted, employment, employer in reader(data):
+        name = name or " ".join((employer or "").split())
         kind = classify(title, employment)
-        if kind and location_ok(location, wanted):
-            jobs.append({"id": f"{company_key(company)}:{jid}", "title": title.strip(),
-                         "company": company["name"], "location": location, "url": link,
+        location = kind and matching_places(location, wanted)
+        if location:
+            jobs.append({"id": f"{company_key(company)}:{jid}", "title": " ".join(title.split()),
+                         "company": name or company["id"], "location": location, "url": link,
                          "posted": posted, "type": kind})
-    return jobs
+    return jobs, name or company["id"].replace("-", " ").title()
 
 
-def send_email(jobs, sender, password, recipients):
-    """Email all new jobs in one message. Returns True once it is accepted.
+def send_to_subscribers(jobs, url, secret):
+    """Hand new jobs to the Google script, which emails the people who chose those companies.
 
-    Recipients never see each other: addresses go in the envelope, not the headers.
-    Error details are not printed because they can contain subscribers' addresses.
+    Called even with no new jobs, so that emails still waiting there get sent.
+    Returns True once the script has accepted the jobs.
     """
-    first = " ".join(f"{jobs[0]['title']} at {jobs[0]['company']}".split())
-    msg = EmailMessage()
-    msg["Subject"] = first if len(jobs) == 1 else f"{first} and {len(jobs) - 1} more"
-    msg["From"] = formataddr(("First Role", sender))
-    msg["To"] = sender
-    msg["List-Unsubscribe"] = f"<mailto:{sender}?subject=unsubscribe>"
-    footer = "To stop these emails, reply with the word unsubscribe."
-    msg.set_content("\n\n".join(
-        f"{j['title']}\n{j['company']} | {j['location']} | {j['type']}\nApply: {j['url']}"
-        for j in jobs) + f"\n\n{footer}\n")
-    esc = html.escape
-    msg.add_alternative('<div style="font-family:sans-serif;max-width:560px">' + "".join(
-        f'<p style="margin:0 0 20px"><strong>{esc(j["title"])}</strong><br>'
-        f'{esc(j["company"])} · {esc(j["location"])} · {j["type"]}<br>'
-        f'<a href="{esc(j["url"])}">Apply on company site</a></p>' for j in jobs)
-        + f'<p style="color:#666;font-size:13px">{footer}</p></div>', subtype="html")
-    accepted = False
+    body = {"action": "notify", "secret": secret,
+            "jobs": [{**{k: j[k] for k in ("id", "title", "company", "location", "type", "url")},
+                      "key": j["id"].rsplit(":", 1)[0]} for j in jobs]}
     try:
-        with smtplib.SMTP_SSL(os.getenv("SMTP_HOST") or "smtp.gmail.com", 465, timeout=40) as smtp:
-            smtp.login(sender, password)
-            for i in range(0, len(recipients), 90):
-                refused = smtp.send_message(msg, to_addrs=recipients[i:i + 90])
-                accepted = True
-                if refused:
-                    print(f"::warning::{len(refused)} email address(es) were refused")
+        answer = http_json(url, body)
     except Exception as e:
-        after = "some subscribers were missed" if accepted else "will retry next run"
-        print(f"::warning::Email problem ({type(e).__name__}); {after}")
-    return accepted
+        print(f"::warning::Email alerts: could not reach the Google script ({type(e).__name__}); will retry")
+        return False
+    if not answer.get("ok"):
+        print(f"::warning::Email alerts: {answer.get('message')} Will retry")
+        return False
+    print(f"Email alerts: sent {answer.get('emails', 0)} email(s)")
+    return True
 
 
 def load(path, default):
@@ -158,19 +149,28 @@ def run(root=ROOT):
 
     def attempt(company):
         try:
-            return company, read_company(company, config["locations"])
+            jobs, names[company_key(company)] = read_company(company, config["locations"])
+            return company, jobs
+        except urllib.error.HTTPError as e:
+            if e.code == 404:  # portal closed or moved
+                names.pop(company_key(company), None)
+                return company, []
+            problem = f"HTTP {e.code}"
         except Exception as e:
-            print(f"::warning::{company['name']}: could not read portal ({type(e).__name__}: {e})")
-            return company, None
+            problem = type(e).__name__
+        print(f"Could not read {company_key(company)} ({problem})")
+        return company, None
 
-    # Empty list = alert for every company. Names ignore capital letters.
-    alert_for = {n.strip().lower() for n in config.get("alert_companies", [])}
-    for name in sorted(alert_for - {c["name"].lower() for c in config["companies"]}):
-        print(f"::warning::alert_companies has '{name}', which is not in companies")
+    everyone = {company_key(c): c for c in load(root / "companies.json", []) + config["companies"]}
+    names = {c["key"]: c["name"] for c in load(root / "docs/companies.json", [])}
+    has_jobs = {j["id"].rsplit(":", 1)[0] for j in old.values()}
+    turn = os.getenv("GITHUB_RUN_NUMBER")
+    due = [c for i, (key, c) in enumerate(everyone.items())
+           if not turn or key in has_jobs or key not in known or i % GROUPS == int(turn) % GROUPS]
 
     current, new = [], []
-    with ThreadPoolExecutor(8) as pool:
-        results = list(pool.map(attempt, config["companies"]))
+    with ThreadPoolExecutor(10) as pool:
+        results = list(pool.map(attempt, due))
     for company, jobs in results:
         key = company_key(company)
         if jobs is None:  # portal down: keep showing its last known jobs
@@ -178,26 +178,30 @@ def run(root=ROOT):
             continue
         for j in jobs:
             j["first_seen"] = old.get(j["id"], {}).get("first_seen", now)
-            muted = alert_for and company["name"].lower() not in alert_for
-            if key not in known or muted:
-                seen.add(j["id"])  # first read, or not chosen for alerts: list only
+            if key not in known:
+                seen.add(j["id"])  # first read of a company: list its jobs, don't blast alerts
             elif j["id"] not in seen:
                 new.append(j)
         known.add(key)
         current += jobs
-        print(f"{company['name']}: {len(jobs)} matching")
 
-    sender, password = os.getenv("EMAIL_ADDRESS"), os.getenv("EMAIL_APP_PASSWORD")
-    recipients = sorted(set(re.split(r"[\s,;]+", os.getenv("ALERT_EMAILS") or "")) - {""})
-    if not (sender and password and recipients):
-        print("Email is not set up; skipping alerts")
+    url, secret = config.get("signup_url"), os.getenv("ALERT_SECRET")
+    if not (url and secret):
+        print("Email alerts are not set up yet; skipping")
         seen.update(j["id"] for j in new)
-    elif new and send_email(new, sender, password, recipients):
+    elif send_to_subscribers(new, url, secret):
         seen.update(j["id"] for j in new)
 
     current.sort(key=lambda j: (j["posted"] or j["first_seen"], j["id"]), reverse=True)
-    save(root / "docs/jobs.json", {"signup": config.get("email_signup_url", ""), "jobs": current})
+    save(root / "docs/jobs.json", {"signup": url or "",
+                                   "watching": len(everyone), "jobs": current})
+    save(root / "docs/companies.json", sorted(({"key": k, "name": n} for k, n in names.items() if k in everyone),
+                                              key=lambda c: (c["name"].lower(), c["key"])))
     save(root / "state.json", {"companies": sorted(known), "seen": sorted(seen)})
+    failed = sum(jobs is None for _, jobs in results)
+    print(f"Read {len(due)} of {len(everyone)} portals, {failed} failed")
+    if failed > len(due) / 2:
+        print("::warning::More than half of the portals could not be read")
     print(f"{len(current)} jobs listed, {len(new)} to alert")
     return new
 
