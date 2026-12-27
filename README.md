@@ -1,6 +1,6 @@
 # Internship alerts
 
-Checks about 750 company career portals and lists internship and fresher
+Checks over 1,000 company career portals and lists internship and fresher
 roles on a website, and emails new ones to your subscribers.
 
 ## Put it online
@@ -69,7 +69,9 @@ Edit `locations` in `config.json`. Use `[]` for worldwide. After widening it, de
 
 - Companies with open roles are read on every run (about every 10 minutes). The rest take
   turns, about once an hour.
-- Only portals on Greenhouse, Lever and Ashby are covered.
+- Covered: Greenhouse, Lever, Ashby, Workday (through its public sitemaps), Google and Amazon.
+- Workday sometimes blocks automated visitors. Those companies are skipped, not worked around.
+- Meta is not covered: its site requires written permission for automated collection.
 - A free Gmail account can send about 100 script emails a day, including confirmations.
   Alerts over the limit wait and go out when it resets, for up to 3 days.
 - GitHub can start scheduled runs late, so alerts take minutes and sometimes longer.
