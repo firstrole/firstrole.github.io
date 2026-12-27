@@ -18,8 +18,7 @@ Visitors enter their email and pick companies on the site. Addresses are kept in
 private Google Sheet, never in this public repository.
 
 1. On a computer, open https://script.new to start a new Apps Script project.
-2. Delete what is there and paste in everything from `apps-script/Code.gs`. Check that
-   `SITE` near the top is your website link. Save.
+2. Delete what is there and paste in everything from `apps-script/Code.gs`.  Save.
 3. Choose **setup** in the toolbar and press **Run**. This creates a private sheet named
    "First Role subscribers" in your Google Drive. Allow the permissions. Copy the
    secret from the execution log.
@@ -45,7 +44,7 @@ Open the company's careers page, click a job, and look at the link:
 | `jobs.lever.co/acme/...` | `lever` | `acme` |
 | `jobs.ashbyhq.com/acme/...` | `ashby` | `acme` |
 
-Add a line to `companies` in `config.json`. The large built-in list is in `companies.json`. Companies on other portals need their own
+Add a line to `companies` in `config.json`. The large built-in list is in `portals.json`. Companies on other portals need their own
 reader function in `fetch_jobs.py`; check the site's terms first.
 
 ## Subscribers
