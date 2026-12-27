@@ -43,7 +43,8 @@ def matching_places(location, wanted):
     if not wanted:
         return location or "Not stated"
     pattern = re.compile(r"\b(" + "|".join(map(re.escape, wanted)) + r")\b", re.I)
-    return "; ".join(p.strip() for p in location.split(";") if pattern.search(p))
+    return "; ".join(p.strip() for p in location.split(";")
+                     if pattern.search(p) and not re.search(r"\b(USA|United States|Pakistan)\b", p, re.I))
 
 
 # --- one reader per portal type: yields id, title, location, url, posted, employment, company
@@ -77,11 +78,75 @@ def ashby(data):
                j.get("publishedAt"), j.get("employmentType") or "", None)
 
 
+def workday(company):
+    """Read the sitemaps Workday publishes for crawlers. Title and place come from the link."""
+    found = {}
+    for site in company["sites"]:
+        server, name = site.split("/")
+        try:
+            page = http_text(f"https://{company['id']}.{server}.myworkdayjobs.com/{name}/siteMap.xml")
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                continue
+            raise
+        for link in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", page):
+            link = html.unescape(link)
+            m = re.search(r"/job/([^/]+)/([^/?]+)_([^/_?]+)$", link)
+            if m:
+                place, title, ref = (urllib.parse.unquote(x) for x in m.groups())
+                ref = re.sub(r"-\d{1,2}$", "", ref)  # -1, -2 are copies of one job
+                found.setdefault(ref, (ref, words(title), words(place), link, None, "", None))
+    return found.values()
+
+
+def words(slug):
+    """'India---Pune' -> 'India - Pune'"""
+    return re.sub(r"-+", lambda m: " " if len(m[0]) == 1 else " - ", slug).strip(" -")
+
+
+def amazon(company):
+    found = {}
+    for query in ("intern", "apprentice", "graduate"):
+        data = http_json("https://www.amazon.jobs/en/search.json?country=IND&result_limit=100"
+                         f"&sort=recent&base_query={query}")
+        for j in data["jobs"]:
+            try:
+                posted = datetime.strptime(j.get("posted_date") or "", "%B %d, %Y").date().isoformat()
+            except ValueError:
+                posted = None
+            place = (j.get("normalized_location") or j.get("location") or "").replace(", IND", ", India")
+            found[j["id_icims"]] = (j["id_icims"], j["title"], place,
+                                    "https://www.amazon.jobs" + j["job_path"], posted, "", None)
+    return found.values()
+
+
+def google(company):
+    """First page of Google's internship search for India (its robots.txt asks bots to skip later pages)."""
+    base = "https://www.google.com/about/careers/applications/jobs/results"
+    page = http_text(f"{base}?location=India&target_level=INTERN_AND_APPRENTICE")
+    found = {}
+    for tag in re.findall(r"<a\b[^>]*jobs/results/\d+-[^>]*>", page):
+        jid, slug = re.search(r"jobs/results/(\d+)-([\w-]+)", tag).groups()
+        label = re.search(r'aria-label="Learn more about ([^"]+)"', tag)
+        title = html.unescape(label[1]) if label else words(slug).title()
+        found[jid] = (jid, title, "India", f"{base}/{jid}-{slug}", None, "Intern", None)
+    if not found and "Search Jobs" not in page:
+        raise ValueError("unexpected Google page")
+    return found.values()
+
+
+SPECIAL = {"workday": workday, "amazon": amazon, "google": google}
 PORTALS = {
     "greenhouse": ("https://boards-api.greenhouse.io/v1/boards/{}/jobs", greenhouse),
     "lever": ("https://api.lever.co/v0/postings/{}?mode=json", lever),
     "ashby": ("https://api.ashbyhq.com/posting-api/job-board/{}", ashby),
 }
+
+
+def http_text(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "internship-alerts/1.0"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read().decode("utf-8", "replace")
 
 
 def http_json(url, payload=None):
@@ -97,10 +162,13 @@ def company_key(company):
 
 
 def read_company(company, wanted):
-    url, reader = PORTALS[company["portal"]]
     jobs, name = [], company.get("name")
-    data = http_json(url.format(urllib.parse.quote(company["id"])))
-    for jid, title, location, link, posted, employment, employer in reader(data):
+    if company["portal"] in SPECIAL:
+        rows = SPECIAL[company["portal"]](company)
+    else:
+        url, reader = PORTALS[company["portal"]]
+        rows = reader(http_json(url.format(urllib.parse.quote(company["id"]))))
+    for jid, title, location, link, posted, employment, employer in rows:
         name = name or " ".join((employer or "").split())
         kind = classify(title, employment)
         location = kind and matching_places(location, wanted)
@@ -166,9 +234,12 @@ def run(root=ROOT):
     has_jobs = {j["id"].rsplit(":", 1)[0] for j in old.values()}
     turn = os.getenv("GITHUB_RUN_NUMBER")
     due = [c for i, (key, c) in enumerate(everyone.items())
-           if not turn or key in has_jobs or key not in known or i % GROUPS == int(turn) % GROUPS]
+           if not turn or i % GROUPS == int(turn) % GROUPS
+           or (c["portal"] != "workday" and (key in has_jobs or key not in known))]
 
-    current, new = [], []
+    # Companies whose turn it isn't keep the jobs found last time.
+    waiting = set(everyone) - {company_key(c) for c in due}
+    current, new = [j for j in old.values() if j["id"].rsplit(":", 1)[0] in waiting], []
     with ThreadPoolExecutor(10) as pool:
         results = list(pool.map(attempt, due))
     for company, jobs in results:
@@ -177,9 +248,13 @@ def run(root=ROOT):
             current += [j for j in old.values() if j["id"].startswith(key + ":")]
             continue
         for j in jobs:
-            j["first_seen"] = old.get(j["id"], {}).get("first_seen", now)
+            before = old.get(j["id"], {})
+            j["first_seen"] = before.get("first_seen", now)
+            if before.get("undated"):
+                j["undated"] = True
             if key not in known:
                 seen.add(j["id"])  # first read of a company: list its jobs, don't blast alerts
+                j["undated"] = not j["posted"]  # we can't know how old these are
             elif j["id"] not in seen:
                 new.append(j)
         known.add(key)
