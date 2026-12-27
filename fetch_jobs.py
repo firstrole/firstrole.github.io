@@ -185,7 +185,9 @@ def send_to_subscribers(jobs, url, secret):
     Called even with no new jobs, so that emails still waiting there get sent.
     Returns True once the script has accepted the jobs.
     """
-    body = {"action": "notify", "secret": secret,
+    owner, _, repo = os.getenv("GITHUB_REPOSITORY", "").lower().partition("/")
+    site = f"https://{owner}.github.io/" + ("" if repo == f"{owner}.github.io" else f"{repo}/")
+    body = {"action": "notify", "secret": secret, "site": site if owner else "",
             "jobs": [{**{k: j[k] for k in ("id", "title", "company", "location", "type", "url")},
                       "key": j["id"].rsplit(":", 1)[0]} for j in jobs]}
     try:
@@ -229,8 +231,8 @@ def run(root=ROOT):
         print(f"Could not read {company_key(company)} ({problem})")
         return company, None
 
-    everyone = {company_key(c): c for c in load(root / "companies.json", []) + config["companies"]}
-    names = {c["key"]: c["name"] for c in load(root / "docs/companies.json", [])}
+    everyone = {company_key(c): c for c in load(root / "portals.json", []) + config["companies"]}
+    names = {c["key"]: c["name"] for c in load(root / "docs/companies.json", []) if "key" in c}
     has_jobs = {j["id"].rsplit(":", 1)[0] for j in old.values()}
     turn = os.getenv("GITHUB_RUN_NUMBER")
     due = [c for i, (key, c) in enumerate(everyone.items())
