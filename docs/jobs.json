@@ -1,7 +1,18 @@
 {
- "signup": "https://script.google.com/macros/s/AKfycbzBSjAt4ZC-Ip0ItYDpHgFSd3DsdAst_gcgmM9w9Z40XdVWfd8_7bdWTKi-rZM8MVJS/exec",
+ "signup": "https://script.google.com/macros/s/AKfycbzqH3okdAFi9-Rrwu3qOm4k1BXD30PcYf9OqYrsEumqAVbGkjmXwdwzRSvpb5zyKnAx/exec",
  "watching": 1127,
  "jobs": [
+  {
+   "id": "workday:salesforce:JR369932",
+   "title": "Summer 2027 Intern - Technical Support",
+   "company": "Salesforce",
+   "location": "India - Bangalore",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T08:46:09+00:00",
+   "undated": true
+  },
   {
    "id": "workday:puma:R45004",
    "title": "Intern Performance Marketing - Marketplace",
