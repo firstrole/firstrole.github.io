@@ -1,7 +1,6 @@
 {
-  "email_signup_url": "",
-  "alert_companies": [],
-  "locations": ["India", "Bengaluru", "Bangalore", "Hyderabad", "Pune", "Mumbai", "Chennai", "Delhi", "Gurugram", "Gurgaon", "Noida", "Kolkata", "Ahmedabad", "Kochi", "Jaipur", "Indore"],
+  "signup_url": "https://script.google.com/macros/s/AKfycbzBSjAt4ZC-Ip0ItYDpHgFSd3DsdAst_gcgmM9w9Z40XdVWfd8_7bdWTKi-rZM8MVJS/exec",
+  "locations": ["India", "Bengaluru", "Bangalore", "Hyderabad", "Pune", "Mumbai", "Chennai", "Delhi", "Gurugram", "Gurgaon", "Noida", "Kolkata", "Ahmedabad", "Kochi", "Jaipur", "Indore", "Coimbatore", "Trivandrum", "Thiruvananthapuram", "Chandigarh", "Mohali", "Nagpur", "Vadodara", "Surat", "Lucknow", "Bhubaneswar", "Mysore", "Mysuru", "Visakhapatnam", "Kerala", "Karnataka", "Maharashtra", "Tamil Nadu", "Telangana", "Haryana", "Uttar Pradesh"],
   "companies": [
     {"name": "Karya", "portal": "greenhouse", "id": "karya"},
     {"name": "Enterpret", "portal": "greenhouse", "id": "enterpret"},
