@@ -3,6 +3,28 @@
  "watching": 1127,
  "jobs": [
   {
+   "id": "workday:dynata:REQ13862",
+   "title": "B2B Custom Recruiting - Freshers",
+   "company": "Dynata",
+   "location": "India Noida",
+   "url": "https://dynata.wd108.myworkdayjobs.com/careers/job/India-Noida/B2B-Custom-Recruiting--Freshers-_REQ13862",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-27T07:55:18+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:cmegroup:35160",
+   "title": "Quant Risk Development Intern",
+   "company": "Cmegroup",
+   "location": "Bangalore - Bagmane Tridib",
+   "url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Bangalore---Bagmane-Tridib/Quant-Risk-Development-Intern_35160",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:55:18+00:00",
+   "undated": true
+  },
+  {
    "id": "workday:lummustechnology:JR100315",
    "title": "Corporate Function Internship",
    "company": "Lummus Technology",
@@ -145,8 +167,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
    "posted": "2026-12-14",
    "type": "Internship",
-   "first_seen": "2026-12-27T07:47:50+00:00",
-   "undated": false
+   "first_seen": "2026-12-27T07:47:50+00:00"
   },
   {
    "id": "amazon:amazon:10627610",
@@ -156,8 +177,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security",
    "posted": "2026-12-14",
    "type": "Internship",
-   "first_seen": "2026-12-27T07:47:50+00:00",
-   "undated": false
+   "first_seen": "2026-12-27T07:47:50+00:00"
   },
   {
    "id": "greenhouse:scopely:5495176008",
@@ -577,8 +597,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10498382/financial-analyst-intern",
    "posted": "2026-08-11",
    "type": "Internship",
-   "first_seen": "2026-12-27T07:47:50+00:00",
-   "undated": false
+   "first_seen": "2026-12-27T07:47:50+00:00"
   },
   {
    "id": "greenhouse:enterpret:7847134003",

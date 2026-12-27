@@ -755,8 +755,15 @@
   "lever:zimperium",
   "workday:alteryx",
   "workday:applyboard",
+  "workday:ashland",
   "workday:bristolmyerssquibb",
+  "workday:circles",
+  "workday:cmegroup",
+  "workday:cotality",
   "workday:disa",
+  "workday:dynata",
+  "workday:enovix",
+  "workday:equisoft",
   "workday:factset",
   "workday:fmc",
   "workday:gartner",
@@ -767,11 +774,17 @@
   "workday:lummustechnology",
   "workday:meredith",
   "workday:mobility",
+  "workday:modmed",
   "workday:ms",
+  "workday:ohmium",
   "workday:owensminor",
+  "workday:rehlko",
+  "workday:sabre",
+  "workday:schreiberfoods",
   "workday:teladoc",
   "workday:trintech",
-  "workday:usbank"
+  "workday:usbank",
+  "workday:verizon"
  ],
  "seen": [
   "amazon:amazon:10498382",
@@ -849,6 +862,8 @@
   "lever:paytmpayments:fe112581-7743-4bef-ac50-e90f490d7b9a",
   "lever:zeeco:a3a549e6-9c58-4dac-beba-3d34594de473",
   "lever:zeta:331526ff-cb2d-4b93-a812-ff37ebb7edc2",
+  "workday:cmegroup:35160",
+  "workday:dynata:REQ13862",
   "workday:lummustechnology:JR100313",
   "workday:lummustechnology:JR100315"
  ]
