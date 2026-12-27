@@ -772,6 +772,10 @@
   "name": "Cresta"
  },
  {
+  "key": "workday:crowdstrike",
+  "name": "Crowdstrike"
+ },
+ {
   "key": "workday:crowe",
   "name": "Crowe"
  },
@@ -1082,6 +1086,10 @@
  {
   "key": "greenhouse:envoyglobalinc",
   "name": "Envoy Global, Inc."
+ },
+ {
+  "key": "workday:enzazaden",
+  "name": "Enzazaden"
  },
  {
   "key": "greenhouse:eositsolutions",
@@ -1636,6 +1644,10 @@
   "name": "Just Global"
  },
  {
+  "key": "workday:kaleris",
+  "name": "Kaleris"
+ },
+ {
   "key": "greenhouse:karat",
   "name": "Karat"
  },
@@ -2150,6 +2162,10 @@
  {
   "key": "greenhouse:numerix",
   "name": "Numerix"
+ },
+ {
+  "key": "workday:nvent",
+  "name": "Nvent"
  },
  {
   "key": "workday:o9solutions",

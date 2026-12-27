@@ -3,6 +3,28 @@
  "watching": 1127,
  "jobs": [
   {
+   "id": "workday:kaleris:R-100656",
+   "title": "Engineering Intern - Transport Analytics",
+   "company": "Kaleris",
+   "location": "Chennai",
+   "url": "https://kaleris.wd501.myworkdayjobs.com/kaleris_careers/job/Chennai/Engineering-Intern---Transport-Analytics_R-100656",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T16:33:19+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:kaleris:R-100650",
+   "title": "CloudOps Intern",
+   "company": "Kaleris",
+   "location": "Chennai",
+   "url": "https://kaleris.wd501.myworkdayjobs.com/kaleris_careers/job/Chennai/CloudOps-Intern_R-100650",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T16:33:19+00:00",
+   "undated": true
+  },
+  {
    "id": "workday:marvell:2604263",
    "title": "Physical Design Intern - Master s Degree",
    "company": "Marvell",
