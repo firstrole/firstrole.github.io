@@ -1,7 +1,62 @@
 {
  "signup": "https://script.google.com/macros/s/AKfycbzBSjAt4ZC-Ip0ItYDpHgFSd3DsdAst_gcgmM9w9Z40XdVWfd8_7bdWTKi-rZM8MVJS/exec",
- "watching": 751,
+ "watching": 1127,
  "jobs": [
+  {
+   "id": "workday:lummustechnology:JR100315",
+   "title": "Corporate Function Internship",
+   "company": "Lummus Technology",
+   "location": "Gurgaon - India",
+   "url": "https://lummustechnology.wd501.myworkdayjobs.com/LummusTechnology/job/Gurgaon---India/Corporate-Function-Internship_JR100315",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:47:50+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:lummustechnology:JR100313",
+   "title": "Technical Internship",
+   "company": "Lummus Technology",
+   "location": "Gurgaon - India",
+   "url": "https://lummustechnology.wd501.myworkdayjobs.com/LummusTechnology/job/Gurgaon---India/Technical-Internship_JR100313",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:47:50+00:00",
+   "undated": true
+  },
+  {
+   "id": "google:google:116926126638408390",
+   "title": "Research Scientist PhD Intern, Summer 2027",
+   "company": "Google",
+   "location": "India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/116926126638408390-research-scientist-phd-intern-summer-2027",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:47:50+00:00",
+   "undated": true
+  },
+  {
+   "id": "google:google:109976286780105414",
+   "title": "Software Engineering PhD Intern, Summer 2027",
+   "company": "Google",
+   "location": "India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/109976286780105414-software-engineering-phd-intern-summer-2027",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:47:50+00:00",
+   "undated": true
+  },
+  {
+   "id": "google:google:109375266236572358",
+   "title": "Silicon Engineering Intern, PhD, Summer 2027",
+   "company": "Google",
+   "location": "India",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/109375266236572358-silicon-engineering-intern-phd-summer-2027",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:47:50+00:00",
+   "undated": true
+  },
   {
    "id": "greenhouse:gleanwork:4766971005",
    "title": "CA Industrial Trainee",
@@ -81,6 +136,28 @@
    "posted": "2026-12-16T05:43:20.536000+00:00",
    "type": "Internship",
    "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "amazon:amazon:10627794",
+   "title": "SDE I Intern, Amazon University Talent Acquisition",
+   "company": "Amazon",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
+   "posted": "2026-12-14",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:47:50+00:00",
+   "undated": false
+  },
+  {
+   "id": "amazon:amazon:10627610",
+   "title": "Data Center Security Intern, Data Center Security",
+   "company": "Amazon",
+   "location": "Mumbai, Maharashtra, India",
+   "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security",
+   "posted": "2026-12-14",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:47:50+00:00",
+   "undated": false
   },
   {
    "id": "greenhouse:scopely:5495176008",
@@ -491,6 +568,17 @@
    "posted": "2026-08-19T02:00:51-04:00",
    "type": "Internship",
    "first_seen": "2026-12-27T07:10:08+00:00"
+  },
+  {
+   "id": "amazon:amazon:10498382",
+   "title": "Financial Analyst Intern",
+   "company": "Amazon",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.amazon.jobs/en/jobs/10498382/financial-analyst-intern",
+   "posted": "2026-08-11",
+   "type": "Internship",
+   "first_seen": "2026-12-27T07:47:50+00:00",
+   "undated": false
   },
   {
    "id": "greenhouse:enterpret:7847134003",
