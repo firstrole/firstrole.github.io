@@ -2492,6 +2492,10 @@
   "name": "Strata Information Group"
  },
  {
+  "key": "greenhouse:stripe",
+  "name": "Stripe"
+ },
+ {
   "key": "greenhouse:studycareers",
   "name": "Study.com"
  },
