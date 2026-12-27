@@ -3,6 +3,39 @@
  "watching": 1127,
  "jobs": [
   {
+   "id": "workday:puma:R45004",
+   "title": "Intern Performance Marketing - Marketplace",
+   "company": "PUMA",
+   "location": "Local Office Bangalore",
+   "url": "https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-27T08:37:54+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:crowe:R-52660",
+   "title": "Azure Administrator Apprentice",
+   "company": "Crowe",
+   "location": "Hyderabad Telangana India",
+   "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Hyderabad-Telangana-India/Azure-Administrator-Apprentice_R-52660-1",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-27T08:37:54+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:crowe:R-52634",
+   "title": "Data Engineer Apprentice",
+   "company": "Crowe",
+   "location": "Hyderabad Telangana India",
+   "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Hyderabad-Telangana-India/Data-Engineer-Apprentice_R-52634",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-27T08:37:54+00:00",
+   "undated": true
+  },
+  {
    "id": "workday:dynata:REQ13862",
    "title": "B2B Custom Recruiting - Freshers",
    "company": "Dynata",
