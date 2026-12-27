@@ -131,6 +131,7 @@ let jobs = [], field = '', shown = 25;
 const saved = store.get();
 
 function ago(date) {
+  if (!+date) return 'Date not given';
   const d = Math.floor((Date.now() - date) / 864e5);
   return d < 1 ? 'Posted today' : d < 2 ? 'Posted yesterday' : d < 30 ? `Posted ${d} days ago` : 'Posted ' + date.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 }
@@ -219,11 +220,11 @@ $('join').onsubmit = async e => {
     const r = await fetch(signup, { method: 'POST', body: JSON.stringify({ action: 'subscribe', email: $('email').value, companies: all ? '*' : [...chosen], website: $('website').value }) });
     const d = await r.json(); say(d.message);
     if (d.ok) { $('ask').hidden = $('go').hidden = true; $('close').focus(); }
-  } catch { say('Could not sign you up. Check your connection and try again.'); }
+  } catch { say('Sign-ups are not working right now. Please try again later.'); }
   $('go').disabled = false;
 };
 fetch('jobs.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
-  jobs = d.jobs.map(j => ({ ...j, date: new Date(j.posted || j.first_seen), text: `${j.title} ${j.company} ${j.location}`.toLowerCase(),
+  jobs = d.jobs.map(j => ({ ...j, date: new Date(j.posted || (j.undated ? 0 : j.first_seen)), text: `${j.title} ${j.company} ${j.location}`.toLowerCase(),
     field: (FIELDS.find(f => f[1].test(j.title)) || ['Other'])[0], cities: CITIES.filter(c => c[1].test(j.location)).map(c => c[0]) })).sort((a, b) => b.date - a.date);
   if (/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(d.signup)) { signup = d.signup; $('alerts').hidden = false; }
   if (d.watching) $('intro').textContent = `Internships and fresher jobs in India, read directly from ${d.watching} company career portals.`;
