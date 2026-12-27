@@ -1428,6 +1428,10 @@
   "name": "Harness"
  },
  {
+  "key": "workday:harriscomputer",
+  "name": "Harris Computer"
+ },
+ {
   "key": "ashby:harvey",
   "name": "Harvey"
  },
