@@ -592,6 +592,10 @@
   "name": "Cin7"
  },
  {
+  "key": "workday:cip",
+  "name": "Cip"
+ },
+ {
   "key": "workday:circles",
   "name": "Circles"
  },
@@ -1784,6 +1788,10 @@
   "name": "Litmos"
  },
  {
+  "key": "workday:livenation",
+  "name": "Livenation"
+ },
+ {
   "key": "workday:lnw",
   "name": "Lnw"
  },
@@ -2644,6 +2652,10 @@
   "name": "Rubrik Job Board"
  },
  {
+  "key": "workday:russell",
+  "name": "Russell Investments"
+ },
+ {
   "key": "lever:rws",
   "name": "RWS"
  },
@@ -2844,6 +2856,10 @@
   "name": "Soho House & Co."
  },
  {
+  "key": "workday:solera",
+  "name": "Solera"
+ },
+ {
   "key": "ashby:solvd",
   "name": "Solvd"
  },
@@ -2988,6 +3004,10 @@
   "name": "Syner-G"
  },
  {
+  "key": "workday:synnex",
+  "name": "Synnex"
+ },
+ {
   "key": "lever:sysdig",
   "name": "Sysdig"
  },
@@ -3106,6 +3126,10 @@
  {
   "key": "greenhouse:togetherai",
   "name": "Together AI"
+ },
+ {
+  "key": "workday:tollgroup",
+  "name": "Tollgroup"
  },
  {
   "key": "greenhouse:toradex",
@@ -3334,6 +3358,10 @@
  {
   "key": "greenhouse:wrike",
   "name": "Wrike"
+ },
+ {
+  "key": "workday:wwecorp",
+  "name": "Wwecorp"
  },
  {
   "key": "greenhouse:xendit",
