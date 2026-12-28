@@ -3,6 +3,17 @@
  "watching": 1127,
  "jobs": [
   {
+   "id": "workday:jll:REQ556937",
+   "title": "Intern India",
+   "company": "Jll",
+   "location": "Mumbai MH",
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Mumbai-MH/Intern-India_REQ556937",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-28T20:55:45+00:00",
+   "undated": true
+  },
+  {
    "id": "amazon:amazon:10563243",
    "title": "Technical Infrastructure Program Manager Intern",
    "company": "Amazon",
@@ -185,17 +196,6 @@
    "url": "https://dynata.wd108.myworkdayjobs.com/careers/job/India-Noida/B2B-Custom-Recruiting--Freshers-_REQ13862",
    "posted": null,
    "type": "Fresher",
-   "first_seen": "2026-12-27T07:55:18+00:00",
-   "undated": true
-  },
-  {
-   "id": "workday:cmegroup:35160",
-   "title": "Quant Risk Development Intern",
-   "company": "Cmegroup",
-   "location": "Bangalore - Bagmane Tridib",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Bangalore---Bagmane-Tridib/Quant-Risk-Development-Intern_35160",
-   "posted": null,
-   "type": "Internship",
    "first_seen": "2026-12-27T07:55:18+00:00",
    "undated": true
   },
