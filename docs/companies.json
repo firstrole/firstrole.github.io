@@ -544,6 +544,10 @@
   "name": "cargo-partner"
  },
  {
+  "key": "workday:carrier",
+  "name": "Carrier"
+ },
+ {
   "key": "ashby:cartesia",
   "name": "Cartesia"
  },
@@ -1086,10 +1090,6 @@
  {
   "key": "greenhouse:ensono",
   "name": "Ensono"
- },
- {
-  "key": "greenhouse:enterpret",
-  "name": "Enterpret"
  },
  {
   "key": "lever:entrata",
@@ -2192,6 +2192,10 @@
   "name": "o9 Solutions"
  },
  {
+  "key": "workday:oaktree",
+  "name": "Oaktree"
+ },
+ {
   "key": "ashby:obrio",
   "name": "Obrio"
  },
@@ -2418,6 +2422,10 @@
  {
   "key": "greenhouse:pistontechnologies",
   "name": "Piston Technologies"
+ },
+ {
+  "key": "workday:pladis",
+  "name": "Pladis"
  },
  {
   "key": "ashby:plane",
@@ -2982,6 +2990,10 @@
  {
   "key": "greenhouse:supplyhouse",
   "name": "SupplyHouse.com"
+ },
+ {
+  "key": "workday:surbanajurong",
+  "name": "Surbanajurong"
  },
  {
   "key": "greenhouse:sureify",
