@@ -3,6 +3,17 @@
  "watching": 1127,
  "jobs": [
   {
+   "id": "workday:csagroup:R004822",
+   "title": "Intern - Technician",
+   "company": "CSA Group",
+   "location": "Bangalore",
+   "url": "https://csagroup.wd3.myworkdayjobs.com/csagroup/job/Bangalore/Intern--Technician-_R004822",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-29T19:12:13+00:00",
+   "undated": true
+  },
+  {
    "id": "workday:quantiphi:JR12715",
    "title": "Intern - People Insights",
    "company": "Quantiphi",
@@ -241,17 +252,6 @@
    "posted": null,
    "type": "Internship",
    "first_seen": "2026-12-27T10:29:23+00:00",
-   "undated": true
-  },
-  {
-   "id": "workday:salesforce:JR369932",
-   "title": "Summer 2027 Intern - Technical Support",
-   "company": "Salesforce",
-   "location": "India - Bangalore",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
-   "posted": null,
-   "type": "Internship",
-   "first_seen": "2026-12-27T08:46:09+00:00",
    "undated": true
   },
   {

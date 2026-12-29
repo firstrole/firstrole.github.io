@@ -840,6 +840,10 @@
   "name": "Crypto.com"
  },
  {
+  "key": "workday:csagroup",
+  "name": "CSA Group"
+ },
+ {
   "key": "ashby:cube",
   "name": "Cube"
  },
