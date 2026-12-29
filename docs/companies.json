@@ -28,6 +28,10 @@
   "name": "Acceldata"
  },
  {
+  "key": "workday:accelya",
+  "name": "Accelya"
+ },
+ {
   "key": "lever:achievers",
   "name": "Achievers"
  },
@@ -1312,6 +1316,10 @@
   "name": "FormativGroup"
  },
  {
+  "key": "workday:fortrea",
+  "name": "Fortrea"
+ },
+ {
   "key": "greenhouse:forwardnetworks",
   "name": "Forward"
  },
@@ -2424,6 +2432,10 @@
   "name": "Payoneer"
  },
  {
+  "key": "workday:paypal",
+  "name": "PayPal"
+ },
+ {
   "key": "greenhouse:pay2dc",
   "name": "PayPay India"
  },
@@ -2616,6 +2628,10 @@
   "name": "Q2"
  },
  {
+  "key": "workday:quantiphi",
+  "name": "Quantiphi"
+ },
+ {
   "key": "greenhouse:quberesearchandtechnologies",
   "name": "Qube Research & Technologies"
  },
@@ -2752,6 +2768,10 @@
   "name": "Safe"
  },
  {
+  "key": "workday:sailpoint",
+  "name": "Sailpoint"
+ },
+ {
   "key": "greenhouse:salaryfinance",
   "name": "Salary Finance"
  },
@@ -2886,6 +2906,10 @@
  {
   "key": "lever:sitetracker",
   "name": "Sitetracker"
+ },
+ {
+  "key": "workday:situsamc",
+  "name": "SitusAMC"
  },
  {
   "key": "greenhouse:skildai-careers",
@@ -3082,6 +3106,10 @@
  {
   "key": "greenhouse:syndigo",
   "name": "Syndigo"
+ },
+ {
+  "key": "workday:synechron",
+  "name": "Synechron"
  },
  {
   "key": "workday:syneoshealth",
@@ -3370,6 +3398,10 @@
  {
   "key": "workday:viavisolutions",
   "name": "Viavisolutions"
+ },
+ {
+  "key": "workday:visa",
+  "name": "Visa"
  },
  {
   "key": "lever:viseven",
