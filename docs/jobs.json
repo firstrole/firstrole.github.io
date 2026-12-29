@@ -3,6 +3,72 @@
  "watching": 1127,
  "jobs": [
   {
+   "id": "workday:viavisolutions:250003882",
+   "title": "Intern 9",
+   "company": "Viavisolutions",
+   "location": "Chennai IND",
+   "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Chennai-IND/Intern-9_250003882",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-29T03:35:09+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:viavisolutions:250003881",
+   "title": "Intern 8",
+   "company": "Viavisolutions",
+   "location": "Chennai IND",
+   "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Chennai-IND/Intern-8_250003881",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-29T03:35:09+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:viavisolutions:250003878",
+   "title": "Intern 6",
+   "company": "Viavisolutions",
+   "location": "Chennai IND",
+   "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Chennai-IND/Intern-6_250003878",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-29T03:35:09+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:micron:JR116010",
+   "title": "Apply now India Campus Team",
+   "company": "Micron",
+   "location": "Hyderabad - Phoenix Aquila India",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Apply-now-India-Campus-Team-_JR116010",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-29T03:35:09+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:micron:JR107694",
+   "title": "Technician Apprentice",
+   "company": "Micron",
+   "location": "Sanand - 303A - ATSSDMOD India",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Technician-Apprentice_JR107694",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-29T03:35:09+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:micron:JR107412",
+   "title": "Automation Intern Engineer",
+   "company": "Micron",
+   "location": "Sanand - 303A - ATSSDMOD India",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412",
+   "posted": null,
+   "type": "Internship",
+   "first_seen": "2026-12-29T03:35:09+00:00",
+   "undated": true
+  },
+  {
    "id": "workday:jll:REQ556937",
    "title": "Intern India",
    "company": "Jll",

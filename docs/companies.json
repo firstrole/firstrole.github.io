@@ -196,6 +196,10 @@
   "name": "Amtech Software"
  },
  {
+  "key": "workday:analogdevices",
+  "name": "Analog Devices"
+ },
+ {
   "key": "greenhouse:anaplan",
   "name": "Anaplan"
  },
@@ -594,6 +598,10 @@
  {
   "key": "workday:cengage",
   "name": "Cengage"
+ },
+ {
+  "key": "workday:centricsoftware",
+  "name": "Centricsoftware"
  },
  {
   "key": "workday:cgg",
@@ -1632,6 +1640,10 @@
   "name": "IonQ"
  },
  {
+  "key": "workday:issgovernance",
+  "name": "Issgovernance"
+ },
+ {
   "key": "greenhouse:itd",
   "name": "itD Tech"
  },
@@ -1992,6 +2004,10 @@
   "name": "Mico"
  },
  {
+  "key": "workday:micron",
+  "name": "Micron"
+ },
+ {
   "key": "lever:mindtickle",
   "name": "Mindtickle"
  },
@@ -2204,6 +2220,10 @@
   "name": "Nivoda"
  },
  {
+  "key": "workday:nordsonhcm",
+  "name": "Nordsonhcm"
+ },
+ {
   "key": "greenhouse:northpointtechnology",
   "name": "North Point Technology"
  },
@@ -2278,6 +2298,10 @@
  {
   "key": "lever:omnidian",
   "name": "Omnidian"
+ },
+ {
+  "key": "workday:omnissa",
+  "name": "Omnissa"
  },
  {
   "key": "ashby:oneapp",
@@ -2570,6 +2594,10 @@
  {
   "key": "lever:protolabs",
   "name": "Protolabs"
+ },
+ {
+  "key": "workday:prudential",
+  "name": "Prudential"
  },
  {
   "key": "greenhouse:pubmatic",
@@ -3136,6 +3164,10 @@
   "name": "TELUS Digital"
  },
  {
+  "key": "workday:temenos",
+  "name": "Temenos"
+ },
+ {
   "key": "greenhouse:tenableinc",
   "name": "Tenable, Inc."
  },
@@ -3334,6 +3366,10 @@
  {
   "key": "greenhouse:verve",
   "name": "Verve"
+ },
+ {
+  "key": "workday:viavisolutions",
+  "name": "Viavisolutions"
  },
  {
   "key": "lever:viseven",
