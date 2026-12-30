@@ -3,6 +3,116 @@
  "watching": 1127,
  "jobs": [
   {
+   "id": "workday:mywdhr:R-105810",
+   "title": "Trainee - Digital Item set up",
+   "company": "Mywdhr",
+   "location": "Bangalore",
+   "url": "https://mywdhr.wd1.myworkdayjobs.com/Saks_OffFifth_Careers/job/Bangalore/Trainee---Digital-Item-set-up_R-105810",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-30T07:25:19+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:mywdhr:R-105808",
+   "title": "Trainee - Product copy writer",
+   "company": "Mywdhr",
+   "location": "Bangalore",
+   "url": "https://mywdhr.wd1.myworkdayjobs.com/Saks_OffFifth_Careers/job/Bangalore/Trainee---Product-copy-writer_R-105808",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-30T07:25:19+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:mywdhr:R-105794",
+   "title": "Trainee - Sales Audit",
+   "company": "Mywdhr",
+   "location": "Bangalore",
+   "url": "https://mywdhr.wd1.myworkdayjobs.com/Saks_OffFifth_Careers/job/Bangalore/Trainee---Sales-Audit_R-105794",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-30T07:25:19+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:mywdhr:R-105787",
+   "title": "Trainee - Risk Operations",
+   "company": "Mywdhr",
+   "location": "Bangalore",
+   "url": "https://mywdhr.wd1.myworkdayjobs.com/Saks_OffFifth_Careers/job/Bangalore/Trainee--Risk-Operations_R-105787",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-30T07:25:19+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:mywdhr:R-105786",
+   "title": "Trainee - Capital Payables",
+   "company": "Mywdhr",
+   "location": "Bangalore",
+   "url": "https://mywdhr.wd1.myworkdayjobs.com/Saks_OffFifth_Careers/job/Bangalore/Trainee--Capital-Payables_R-105786",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-30T07:25:19+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:mywdhr:R-105784",
+   "title": "Trainee - General Accounting",
+   "company": "Mywdhr",
+   "location": "Bangalore",
+   "url": "https://mywdhr.wd1.myworkdayjobs.com/Saks_OffFifth_Careers/job/Bangalore/Trainee---General-Accounting_R-105784",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-30T07:25:19+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:mywdhr:R-105783",
+   "title": "Trainee - Vendor Relations",
+   "company": "Mywdhr",
+   "location": "Bangalore",
+   "url": "https://mywdhr.wd1.myworkdayjobs.com/Saks_OffFifth_Careers/job/Bangalore/Trainee--Vendor-Relations_R-105783",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-30T07:25:19+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:mywdhr:R-103872",
+   "title": "Trainee - Bank Card Admin",
+   "company": "Mywdhr",
+   "location": "Bangalore",
+   "url": "https://mywdhr.wd1.myworkdayjobs.com/Saks_OffFifth_Careers/job/Bangalore/Trainee--Bank-Card-Admin_R-103872",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-30T07:25:19+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:mywdhr:R-103782",
+   "title": "Trainee Advanced Analytics",
+   "company": "Mywdhr",
+   "location": "Bangalore",
+   "url": "https://mywdhr.wd1.myworkdayjobs.com/Saks_OffFifth_Careers/job/Bangalore/Trainee-Advanced-Analytics_R-103782",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-30T07:25:19+00:00",
+   "undated": true
+  },
+  {
+   "id": "workday:endo:R003479",
+   "title": "Associate Trainee",
+   "company": "Endo",
+   "location": "India - Pudupakkam",
+   "url": "https://endo.wd1.myworkdayjobs.com/External/job/India---Pudupakkam/Associate-Trainee_R003479",
+   "posted": null,
+   "type": "Fresher",
+   "first_seen": "2026-12-30T07:25:19+00:00",
+   "undated": true
+  },
+  {
    "id": "workday:csagroup:R004822",
    "title": "Intern - Technician",
    "company": "CSA Group",

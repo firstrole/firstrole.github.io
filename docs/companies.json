@@ -280,6 +280,10 @@
   "name": "Aristocrat"
  },
  {
+  "key": "workday:armaninollp",
+  "name": "Armanino"
+ },
+ {
   "key": "greenhouse:armorcode",
   "name": "ArmorCode Inc."
  },
@@ -634,6 +638,10 @@
  {
   "key": "workday:cip",
   "name": "Cip"
+ },
+ {
+  "key": "workday:circle",
+  "name": "Circle"
  },
  {
   "key": "workday:circles",
@@ -1020,6 +1028,10 @@
   "name": "Dupont"
  },
  {
+  "key": "workday:dxctechnology",
+  "name": "Dxctechnology"
+ },
+ {
   "key": "workday:dynata",
   "name": "Dynata"
  },
@@ -1102,6 +1114,10 @@
  {
   "key": "greenhouse:enchargeai36",
   "name": "EnCharge AI"
+ },
+ {
+  "key": "workday:endo",
+  "name": "Endo"
  },
  {
   "key": "greenhouse:endorlabs",
@@ -1284,6 +1300,10 @@
   "name": "Fireworkhq"
  },
  {
+  "key": "workday:firstam",
+  "name": "First American"
+ },
+ {
   "key": "greenhouse:five9",
   "name": "Five9"
  },
@@ -1426,6 +1446,10 @@
  {
   "key": "greenhouse:goguardian",
   "name": "GoGuardian"
+ },
+ {
+  "key": "workday:goodyear",
+  "name": "Goodyear"
  },
  {
   "key": "google:google",
@@ -1634,6 +1658,10 @@
  {
   "key": "greenhouse:instead",
   "name": "Instead"
+ },
+ {
+  "key": "workday:intel",
+  "name": "Intel"
  },
  {
   "key": "workday:internationalschools",
@@ -2120,6 +2148,10 @@
   "name": "Mymoose"
  },
  {
+  "key": "workday:mywdhr",
+  "name": "Mywdhr"
+ },
+ {
   "key": "workday:nature",
   "name": "Nature"
  },
@@ -2262,6 +2294,10 @@
  {
   "key": "greenhouse:nozominetworks",
   "name": "Nozomi Networks"
+ },
+ {
+  "key": "workday:ntst",
+  "name": "Ntst"
  },
  {
   "key": "greenhouse:numerix",
@@ -3148,6 +3184,10 @@
   "name": "Take-Two Interactive Software, Inc."
  },
  {
+  "key": "workday:takraf",
+  "name": "Takraf"
+ },
+ {
   "key": "lever:tala",
   "name": "Tala"
  },
@@ -3390,6 +3430,10 @@
  {
   "key": "greenhouse:verifone",
   "name": "Verifone"
+ },
+ {
+  "key": "workday:veripark",
+  "name": "Veripark"
  },
  {
   "key": "workday:verizon",
