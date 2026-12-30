@@ -1,7 +1,7 @@
 name: Check career portals
 on:
-  schedule:
-    - cron: "3-59/10 * * * *"
+  # schedule:
+   # - cron: "3-59/10 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
