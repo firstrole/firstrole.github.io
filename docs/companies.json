@@ -1284,6 +1284,10 @@
   "name": "Fever"
  },
  {
+  "key": "workday:ffive",
+  "name": "Ffive"
+ },
+ {
   "key": "greenhouse:fictiv",
   "name": "Fictiv"
  },
@@ -2068,6 +2072,10 @@
   "name": "Micron"
  },
  {
+  "key": "workday:mimecast",
+  "name": "Mimecast"
+ },
+ {
   "key": "lever:mindtickle",
   "name": "Mindtickle"
  },
@@ -2638,6 +2646,10 @@
  {
   "key": "workday:premierresearch",
   "name": "Premierresearch"
+ },
+ {
+  "key": "workday:pretiumenterpriseservices",
+  "name": "Pretiumenterpriseservices"
  },
  {
   "key": "workday:procore",
