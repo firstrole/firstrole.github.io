@@ -448,6 +448,10 @@
   "name": "Bluevine - India"
  },
  {
+  "key": "workday:boeing",
+  "name": "Boeing"
+ },
+ {
   "key": "greenhouse:boku",
   "name": "Boku"
  },
@@ -974,6 +978,10 @@
  {
   "key": "greenhouse:disco",
   "name": "DISCO"
+ },
+ {
+  "key": "workday:disney",
+  "name": "Disney"
  },
  {
   "key": "greenhouse:dominodatalab",
@@ -1838,6 +1846,10 @@
  {
   "key": "greenhouse:labelbox",
   "name": "Labelbox"
+ },
+ {
+  "key": "workday:lambweston",
+  "name": "Lamb Weston"
  },
  {
   "key": "greenhouse:landor",
